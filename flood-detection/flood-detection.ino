@@ -72,5 +72,5 @@ void loop() {                                   // Main loop of the flood detect
         tTelemetry = now;                        // Update the timestamp of the last telemetry publish to the current time
         telemetry::publish(waterLevel, status);  // Publish the current water level and alert status to the telemetry system
     }
-    delay(1000);                                 // Delay for 1 second before the next loop iteration - This is used for spacing out readings while testing.  Especially useful for observing and correlating serial output, sensor display, and logic level analysis.
+    //delay(1000);                                 // Delay for 1 second before the next loop iteration - This is used for spacing out readings while testing.  Especially useful for observing and correlating serial output, sensor display, and logic level analysis.
 }

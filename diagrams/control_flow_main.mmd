@@ -1,0 +1,15 @@
+flowchart TD
+    A([Start]) --> B["Initialize serial, sensor and OLED"]
+    B --> C["Configure Blynk and initiate Wi-Fi"]
+    C --> D["Read millis()"]
+    D --> E["Service Blynk if Wi-Fi connected"]
+    E --> F{"Sensor due?<br/>500 ms"}
+    F -- Yes --> G["Update timestamp<br/>Acquire, filter and classify"]
+    F -- No --> H
+    G --> H{"Display due?<br/>250 ms"}
+    H -- Yes --> I["Update timestamp<br/>Display level or fault"]
+    H -- No --> J
+    I --> J{"Telemetry due?<br/>1000 ms"}
+    J -- Yes --> K["Update timestamp<br/>Publish telemetry"]
+    J -- No --> D
+    K --> D

@@ -1,0 +1,39 @@
+flowchart TB
+    A([Start]) --> B[Initialize serial, sensor, OLED and telemetry]
+    B --> C[Read millis timestamp and service telemetry]
+
+    subgraph LOOP["Scheduled Operations"]
+        direction LR
+
+        D{Sensor interval elapsed?}
+        E{Display interval elapsed?}
+        F{Telemetry interval elapsed?}
+
+        D -- No --> E
+        E -- No --> F
+
+        D -- Yes --> G["Update timestamp<br/>Acquire and filter measurements<br/>Calculate level and evaluate state"]
+        G --> E
+
+        E -- Yes --> H["Update timestamp<br/>Display level and warning state<br/>or sensor error"]
+        H --> F
+
+        F -- Yes --> I["Update timestamp<br/>Publish V0 and V1<br/>if Blynk connected"]
+    end
+
+    C --> D
+    F -- No --> J([Repeat loop])
+    I --> J
+    J --> C
+
+    classDef initialization fill:#f1f5f9,stroke:#64748b,color:#1e293b
+    classDef sensor fill:#eff6ff,stroke:#2563eb,color:#1e293b
+    classDef display fill:#f0fdfa,stroke:#0d9488,color:#1e293b
+    classDef telemetry fill:#fffbeb,stroke:#d97706,color:#1e293b
+
+    class A,B,C,J initialization
+    class D,G sensor
+    class E,H display
+    class F,I telemetry
+
+    style LOOP fill:transparent,stroke:#94a3b8,stroke-dasharray:5 5

@@ -1,0 +1,2165 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:4876
+ho 0 tail 12 room 4
+load:0x40078000,len:16532
+load:0x40080400,len:3500
+entry 0x400805b4
+SENSOR_CONFIG mount_cm=227.00 min_cm=25.00 max_cm=450.00 samples=5 target_cycle_ms=500 timeout_us=30000 inter_ping_delay_ms=30 sound_cm_per_us=0.0343
+Sensor Initialization Complete
+Display Initialization Complete
+Setup complete
+PING cycle=1 ping=1 trigger_us=2096692 gap_us=NA echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=1 ping=2 trigger_us=2150469 gap_us=53777 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=1 ping=3 trigger_us=2204469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=1 ping=4 trigger_us=2258469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=1 ping=5 trigger_us=2312469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=1 start_ms=2096 acquisition_us=269801 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=1 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=2 ping=1 trigger_us=2563584 gap_us=251115 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=2 ping=2 trigger_us=2617469 gap_us=53885 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=2 ping=3 trigger_us=2671469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=2 ping=4 trigger_us=2725469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=2 ping=5 trigger_us=2779469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=2 start_ms=2563 acquisition_us=269896 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=2 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=3 ping=1 trigger_us=3080856 gap_us=301387 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=3 ping=2 trigger_us=3134469 gap_us=53613 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=3 ping=3 trigger_us=3188469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=3 ping=4 trigger_us=3242469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=3 ping=5 trigger_us=3296469 gap_us=54000 echo_us=11874 cm=203.64 result=ACCEPTED
+CYCLE id=3 start_ms=3080 acquisition_us=269624 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=3 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=4 ping=1 trigger_us=3580199 gap_us=283730 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=4 ping=2 trigger_us=3634469 gap_us=54270 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=4 ping=3 trigger_us=3688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=4 ping=4 trigger_us=3742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=4 ping=5 trigger_us=3796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=4 start_ms=3580 acquisition_us=270272 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=4 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=5 ping=1 trigger_us=4081046 gap_us=284577 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=5 ping=2 trigger_us=4134469 gap_us=53423 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=5 ping=3 trigger_us=4188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=5 ping=4 trigger_us=4242469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=5 ping=5 trigger_us=4296469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=5 start_ms=4081 acquisition_us=269446 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=5 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=6 ping=1 trigger_us=4580123 gap_us=283654 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=6 ping=2 trigger_us=4634469 gap_us=54346 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=6 ping=3 trigger_us=4688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=6 ping=4 trigger_us=4742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=6 ping=5 trigger_us=4796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=6 start_ms=4580 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=6 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=7 ping=1 trigger_us=5081121 gap_us=284652 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=7 ping=2 trigger_us=5135469 gap_us=54348 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=7 ping=3 trigger_us=5189469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=7 ping=4 trigger_us=5243469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=7 ping=5 trigger_us=5297469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=7 start_ms=5081 acquisition_us=270369 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=7 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=8 ping=1 trigger_us=5580161 gap_us=282692 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=8 ping=2 trigger_us=5634469 gap_us=54308 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=8 ping=3 trigger_us=5688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=8 ping=4 trigger_us=5742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=8 ping=5 trigger_us=5796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=8 start_ms=5580 acquisition_us=270310 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=8 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=9 ping=1 trigger_us=6081060 gap_us=284591 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=9 ping=2 trigger_us=6134469 gap_us=53409 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=9 ping=3 trigger_us=6188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=9 ping=4 trigger_us=6242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=9 ping=5 trigger_us=6296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=9 start_ms=6081 acquisition_us=269432 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=9 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=10 ping=1 trigger_us=6580179 gap_us=283710 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=10 ping=2 trigger_us=6634469 gap_us=54290 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=10 ping=3 trigger_us=6688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=10 ping=4 trigger_us=6742469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=10 ping=5 trigger_us=6796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=10 start_ms=6580 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=10 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=11 ping=1 trigger_us=7081066 gap_us=284597 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=11 ping=2 trigger_us=7134469 gap_us=53403 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=11 ping=3 trigger_us=7188469 gap_us=54000 echo_us=11874 cm=203.64 result=ACCEPTED
+PING cycle=11 ping=4 trigger_us=7242469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=11 ping=5 trigger_us=7296469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=11 start_ms=7081 acquisition_us=269419 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=11 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=12 ping=1 trigger_us=7580145 gap_us=283676 echo_us=11869 cm=203.55 result=ACCEPTED
+PING cycle=12 ping=2 trigger_us=7634469 gap_us=54324 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=12 ping=3 trigger_us=7688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=12 ping=4 trigger_us=7742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=12 ping=5 trigger_us=7796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=12 start_ms=7580 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=12 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=13 ping=1 trigger_us=8081107 gap_us=284638 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=13 ping=2 trigger_us=8135469 gap_us=54362 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=13 ping=3 trigger_us=8189469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=13 ping=4 trigger_us=8243469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=13 ping=5 trigger_us=8297469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=13 start_ms=8081 acquisition_us=270385 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=13 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=14 ping=1 trigger_us=8580159 gap_us=282690 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=14 ping=2 trigger_us=8634469 gap_us=54310 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=14 ping=3 trigger_us=8688469 gap_us=54000 echo_us=11873 cm=203.62 result=ACCEPTED
+PING cycle=14 ping=4 trigger_us=8742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=14 ping=5 trigger_us=8796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=14 start_ms=8580 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=14 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=15 ping=1 trigger_us=9081066 gap_us=284597 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=15 ping=2 trigger_us=9134469 gap_us=53403 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=15 ping=3 trigger_us=9188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=15 ping=4 trigger_us=9242469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=15 ping=5 trigger_us=9296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=15 start_ms=9081 acquisition_us=269426 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=15 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=16 ping=1 trigger_us=9580138 gap_us=283669 echo_us=11873 cm=203.62 result=ACCEPTED
+PING cycle=16 ping=2 trigger_us=9634469 gap_us=54331 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=16 ping=3 trigger_us=9688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=16 ping=4 trigger_us=9742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=16 ping=5 trigger_us=9796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=16 start_ms=9580 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=16 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=17 ping=1 trigger_us=10081089 gap_us=284620 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=17 ping=2 trigger_us=10134469 gap_us=53380 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=17 ping=3 trigger_us=10188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=17 ping=4 trigger_us=10242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=17 ping=5 trigger_us=10296469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=17 start_ms=10081 acquisition_us=269403 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=17 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=18 ping=1 trigger_us=10580145 gap_us=283676 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=18 ping=2 trigger_us=10634469 gap_us=54324 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=18 ping=3 trigger_us=10688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=18 ping=4 trigger_us=10742469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=18 ping=5 trigger_us=10796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=18 start_ms=10580 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=18 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=19 ping=1 trigger_us=11081054 gap_us=284585 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=19 ping=2 trigger_us=11134469 gap_us=53415 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=19 ping=3 trigger_us=11188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=19 ping=4 trigger_us=11242469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=19 ping=5 trigger_us=11296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=19 start_ms=11081 acquisition_us=269430 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=19 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=20 ping=1 trigger_us=11580159 gap_us=283690 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=20 ping=2 trigger_us=11634469 gap_us=54310 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=20 ping=3 trigger_us=11688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=20 ping=4 trigger_us=11742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=20 ping=5 trigger_us=11796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=20 start_ms=11580 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=20 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=21 ping=1 trigger_us=12081015 gap_us=284546 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=21 ping=2 trigger_us=12134469 gap_us=53454 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=21 ping=3 trigger_us=12188469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=21 ping=4 trigger_us=12242469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=21 ping=5 trigger_us=12296469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=21 start_ms=12080 acquisition_us=269476 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=21 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=22 ping=1 trigger_us=12580179 gap_us=283710 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=22 ping=2 trigger_us=12634469 gap_us=54290 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=22 ping=3 trigger_us=12688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=22 ping=4 trigger_us=12742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=22 ping=5 trigger_us=12796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=22 start_ms=12580 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=22 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=23 ping=1 trigger_us=13081065 gap_us=284596 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=23 ping=2 trigger_us=13134469 gap_us=53404 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=23 ping=3 trigger_us=13188469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=23 ping=4 trigger_us=13242469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=23 ping=5 trigger_us=13296469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=23 start_ms=13081 acquisition_us=269426 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=23 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=24 ping=1 trigger_us=13580159 gap_us=283690 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=24 ping=2 trigger_us=13634469 gap_us=54310 echo_us=11869 cm=203.55 result=ACCEPTED
+PING cycle=24 ping=3 trigger_us=13688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=24 ping=4 trigger_us=13742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=24 ping=5 trigger_us=13796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=24 start_ms=13580 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=24 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=25 ping=1 trigger_us=14081049 gap_us=284580 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=25 ping=2 trigger_us=14134469 gap_us=53420 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=25 ping=3 trigger_us=14188469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=25 ping=4 trigger_us=14242469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=25 ping=5 trigger_us=14296469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+CYCLE id=25 start_ms=14081 acquisition_us=269442 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.93
+LEVEL cycle=25 raw_cm=23.07 reported_cm=23.07 clamped=0
+Water Level: 23.07 cm, Status: Warning
+PING cycle=26 ping=1 trigger_us=14580195 gap_us=283726 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=26 ping=2 trigger_us=14634469 gap_us=54274 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=26 ping=3 trigger_us=14688469 gap_us=54000 echo_us=11871 cm=203.59 result=ACCEPTED
+PING cycle=26 ping=4 trigger_us=14742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=26 ping=5 trigger_us=14796469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=26 start_ms=14580 acquisition_us=270276 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=26 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=27 ping=1 trigger_us=15081026 gap_us=284557 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=27 ping=2 trigger_us=15134469 gap_us=53443 echo_us=11872 cm=203.60 result=ACCEPTED
+PING cycle=27 ping=3 trigger_us=15188469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=27 ping=4 trigger_us=15242469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=27 ping=5 trigger_us=15296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=27 start_ms=15081 acquisition_us=269460 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=27 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+PING cycle=28 ping=1 trigger_us=15580159 gap_us=283690 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=28 ping=2 trigger_us=15634469 gap_us=54310 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=28 ping=3 trigger_us=15688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=28 ping=4 trigger_us=15742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=28 ping=5 trigger_us=15796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=28 start_ms=15580 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=28 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=29 ping=1 trigger_us=16081107 gap_us=284638 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=29 ping=2 trigger_us=16135469 gap_us=54362 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=29 ping=3 trigger_us=16189469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=29 ping=4 trigger_us=16243469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=29 ping=5 trigger_us=16297469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=29 start_ms=16081 acquisition_us=270384 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=29 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=30 ping=1 trigger_us=16580138 gap_us=282669 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=30 ping=2 trigger_us=16634469 gap_us=54331 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=30 ping=3 trigger_us=16688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=30 ping=4 trigger_us=16742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=30 ping=5 trigger_us=16796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=30 start_ms=16580 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=30 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=31 ping=1 trigger_us=17081035 gap_us=284566 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=31 ping=2 trigger_us=17134469 gap_us=53434 echo_us=11871 cm=203.59 result=ACCEPTED
+PING cycle=31 ping=3 trigger_us=17188469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=31 ping=4 trigger_us=17242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=31 ping=5 trigger_us=17296469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=31 start_ms=17081 acquisition_us=269456 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=31 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=32 ping=1 trigger_us=17580168 gap_us=283699 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=32 ping=2 trigger_us=17634469 gap_us=54301 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=32 ping=3 trigger_us=17688469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=32 ping=4 trigger_us=17742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=32 ping=5 trigger_us=17796469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=32 start_ms=17580 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=32 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=33 ping=1 trigger_us=18081034 gap_us=284565 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=33 ping=2 trigger_us=18134469 gap_us=53435 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=33 ping=3 trigger_us=18188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=33 ping=4 trigger_us=18242469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=33 ping=5 trigger_us=18296469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=33 start_ms=18081 acquisition_us=269458 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=33 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+PING cycle=34 ping=1 trigger_us=18580184 gap_us=283715 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=34 ping=2 trigger_us=18634469 gap_us=54285 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=34 ping=3 trigger_us=18688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=34 ping=4 trigger_us=18742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=34 ping=5 trigger_us=18796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=34 start_ms=18580 acquisition_us=270287 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=34 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=35 ping=1 trigger_us=19081083 gap_us=284614 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=35 ping=2 trigger_us=19134469 gap_us=53386 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=35 ping=3 trigger_us=19188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=35 ping=4 trigger_us=19242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=35 ping=5 trigger_us=19296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=35 start_ms=19081 acquisition_us=269401 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=35 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=36 ping=1 trigger_us=19580159 gap_us=283690 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=36 ping=2 trigger_us=19634469 gap_us=54310 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=36 ping=3 trigger_us=19688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=36 ping=4 trigger_us=19742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=36 ping=5 trigger_us=19796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=36 start_ms=19580 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=36 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=37 ping=1 trigger_us=20081031 gap_us=284562 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=37 ping=2 trigger_us=20134469 gap_us=53438 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=37 ping=3 trigger_us=20188469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=37 ping=4 trigger_us=20242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=37 ping=5 trigger_us=20296469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=37 start_ms=20081 acquisition_us=269454 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=37 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=38 ping=1 trigger_us=20580199 gap_us=283730 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=38 ping=2 trigger_us=20634469 gap_us=54270 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=38 ping=3 trigger_us=20688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=38 ping=4 trigger_us=20742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=38 ping=5 trigger_us=20796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=38 start_ms=20580 acquisition_us=270272 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=38 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=39 ping=1 trigger_us=21081061 gap_us=284592 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=39 ping=2 trigger_us=21134469 gap_us=53408 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=39 ping=3 trigger_us=21188469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=39 ping=4 trigger_us=21242469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=39 ping=5 trigger_us=21296469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=39 start_ms=21081 acquisition_us=269431 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=39 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=40 ping=1 trigger_us=21580116 gap_us=283647 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=40 ping=2 trigger_us=21634469 gap_us=54353 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=40 ping=3 trigger_us=21688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=40 ping=4 trigger_us=21742469 gap_us=54000 echo_us=11873 cm=203.62 result=ACCEPTED
+PING cycle=40 ping=5 trigger_us=21796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=40 start_ms=21580 acquisition_us=270355 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=40 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=41 ping=1 trigger_us=22081021 gap_us=284552 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=41 ping=2 trigger_us=22134469 gap_us=53448 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=41 ping=3 trigger_us=22188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=41 ping=4 trigger_us=22242469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=41 ping=5 trigger_us=22296469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=41 start_ms=22080 acquisition_us=269471 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=41 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=42 ping=1 trigger_us=22580190 gap_us=283721 echo_us=11872 cm=203.60 result=ACCEPTED
+PING cycle=42 ping=2 trigger_us=22634469 gap_us=54279 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=42 ping=3 trigger_us=22688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=42 ping=4 trigger_us=22742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=42 ping=5 trigger_us=22796469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=42 start_ms=22580 acquisition_us=270280 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=42 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=43 ping=1 trigger_us=23081074 gap_us=284605 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=43 ping=2 trigger_us=23134469 gap_us=53395 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=43 ping=3 trigger_us=23188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=43 ping=4 trigger_us=23242469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=43 ping=5 trigger_us=23296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=43 start_ms=23081 acquisition_us=269413 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=43 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=44 ping=1 trigger_us=23580138 gap_us=283669 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=44 ping=2 trigger_us=23634469 gap_us=54331 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=44 ping=3 trigger_us=23688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=44 ping=4 trigger_us=23742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=44 ping=5 trigger_us=23796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=44 start_ms=23580 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=44 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=45 ping=1 trigger_us=24081075 gap_us=284606 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=45 ping=2 trigger_us=24134469 gap_us=53394 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=45 ping=3 trigger_us=24188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=45 ping=4 trigger_us=24242469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=45 ping=5 trigger_us=24296469 gap_us=54000 echo_us=11890 cm=203.91 result=ACCEPTED
+CYCLE id=45 start_ms=24081 acquisition_us=269412 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=45 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=46 ping=1 trigger_us=24580138 gap_us=283669 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=46 ping=2 trigger_us=24634469 gap_us=54331 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=46 ping=3 trigger_us=24688469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=46 ping=4 trigger_us=24742469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=46 ping=5 trigger_us=24796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=46 start_ms=24580 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=46 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=47 ping=1 trigger_us=25081067 gap_us=284598 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=47 ping=2 trigger_us=25134469 gap_us=53402 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=47 ping=3 trigger_us=25188469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=47 ping=4 trigger_us=25242469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=47 ping=5 trigger_us=25296469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=47 start_ms=25081 acquisition_us=269425 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=47 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+PING cycle=48 ping=1 trigger_us=25580190 gap_us=283721 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=48 ping=2 trigger_us=25634469 gap_us=54279 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=48 ping=3 trigger_us=25688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=48 ping=4 trigger_us=25742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=48 ping=5 trigger_us=25796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=48 start_ms=25580 acquisition_us=270280 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=48 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=49 ping=1 trigger_us=26081070 gap_us=284601 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=49 ping=2 trigger_us=26134469 gap_us=53399 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=49 ping=3 trigger_us=26188469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=49 ping=4 trigger_us=26242469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=49 ping=5 trigger_us=26296469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=49 start_ms=26081 acquisition_us=269422 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=49 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=50 ping=1 trigger_us=26580138 gap_us=283669 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=50 ping=2 trigger_us=26634469 gap_us=54331 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=50 ping=3 trigger_us=26688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=50 ping=4 trigger_us=26742469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=50 ping=5 trigger_us=26796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=50 start_ms=26580 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=50 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=51 ping=1 trigger_us=27081079 gap_us=284610 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=51 ping=2 trigger_us=27134469 gap_us=53390 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=51 ping=3 trigger_us=27188469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=51 ping=4 trigger_us=27242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=51 ping=5 trigger_us=27296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=51 start_ms=27081 acquisition_us=269412 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=51 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=52 ping=1 trigger_us=27580145 gap_us=283676 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=52 ping=2 trigger_us=27634469 gap_us=54324 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=52 ping=3 trigger_us=27688469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=52 ping=4 trigger_us=27742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=52 ping=5 trigger_us=27796473 gap_us=54004 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=52 start_ms=27580 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=52 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=53 ping=1 trigger_us=28081040 gap_us=284567 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=53 ping=2 trigger_us=28134469 gap_us=53429 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=53 ping=3 trigger_us=28188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=53 ping=4 trigger_us=28242469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=53 ping=5 trigger_us=28296469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=53 start_ms=28081 acquisition_us=269447 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=53 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=54 ping=1 trigger_us=28580168 gap_us=283699 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=54 ping=2 trigger_us=28634469 gap_us=54301 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=54 ping=3 trigger_us=28688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=54 ping=4 trigger_us=28742469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=54 ping=5 trigger_us=28796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=54 start_ms=28580 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=54 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=55 ping=1 trigger_us=29081091 gap_us=284622 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=55 ping=2 trigger_us=29134469 gap_us=53378 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=55 ping=3 trigger_us=29188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=55 ping=4 trigger_us=29242469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=55 ping=5 trigger_us=29296469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=55 start_ms=29081 acquisition_us=269401 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=55 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=56 ping=1 trigger_us=29580199 gap_us=283730 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=56 ping=2 trigger_us=29634469 gap_us=54270 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=56 ping=3 trigger_us=29688469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=56 ping=4 trigger_us=29742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=56 ping=5 trigger_us=29796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=56 start_ms=29580 acquisition_us=270272 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=56 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=57 ping=1 trigger_us=30081019 gap_us=284550 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=57 ping=2 trigger_us=30134469 gap_us=53450 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=57 ping=3 trigger_us=30188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=57 ping=4 trigger_us=30242469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=57 ping=5 trigger_us=30296469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+CYCLE id=57 start_ms=30080 acquisition_us=269471 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=57 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=58 ping=1 trigger_us=30580159 gap_us=283690 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=58 ping=2 trigger_us=30634469 gap_us=54310 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=58 ping=3 trigger_us=30688469 gap_us=54000 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=58 ping=4 trigger_us=30742469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=58 ping=5 trigger_us=30796469 gap_us=54000 echo_us=11900 cm=204.08 result=ACCEPTED
+CYCLE id=58 start_ms=30580 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=58 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+Telemetry Published
+PING cycle=59 ping=1 trigger_us=31081056 gap_us=284587 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=59 ping=2 trigger_us=31134469 gap_us=53413 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=59 ping=3 trigger_us=31188469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=59 ping=4 trigger_us=31242469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=59 ping=5 trigger_us=31296469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=59 start_ms=31081 acquisition_us=269436 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=59 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=60 ping=1 trigger_us=31580204 gap_us=283735 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=60 ping=2 trigger_us=31634469 gap_us=54265 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=60 ping=3 trigger_us=31688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=60 ping=4 trigger_us=31742469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=60 ping=5 trigger_us=31796469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+CYCLE id=60 start_ms=31580 acquisition_us=270267 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=60 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+Telemetry Published
+PING cycle=61 ping=1 trigger_us=32081033 gap_us=284564 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=61 ping=2 trigger_us=32134469 gap_us=53436 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=61 ping=3 trigger_us=32188469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=61 ping=4 trigger_us=32242469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=61 ping=5 trigger_us=32296469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+CYCLE id=61 start_ms=32081 acquisition_us=269453 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=61 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=62 ping=1 trigger_us=32580145 gap_us=283676 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=62 ping=2 trigger_us=32634469 gap_us=54324 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=62 ping=3 trigger_us=32688469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=62 ping=4 trigger_us=32742469 gap_us=54000 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=62 ping=5 trigger_us=32796469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+CYCLE id=62 start_ms=32580 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=62 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+Telemetry Published
+PING cycle=63 ping=1 trigger_us=33081048 gap_us=284579 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=63 ping=2 trigger_us=33134469 gap_us=53421 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=63 ping=3 trigger_us=33188469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=63 ping=4 trigger_us=33242469 gap_us=54000 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=63 ping=5 trigger_us=33296469 gap_us=54000 echo_us=11900 cm=204.08 result=ACCEPTED
+CYCLE id=63 start_ms=33081 acquisition_us=269435 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.07
+LEVEL cycle=63 raw_cm=22.93 reported_cm=22.93 clamped=0
+Water Level: 22.93 cm, Status: Warning
+PING cycle=64 ping=1 trigger_us=33580159 gap_us=283690 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=64 ping=2 trigger_us=33634469 gap_us=54310 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=64 ping=3 trigger_us=33688469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=64 ping=4 trigger_us=33742469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=64 ping=5 trigger_us=33796469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+CYCLE id=64 start_ms=33580 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.07
+LEVEL cycle=64 raw_cm=22.93 reported_cm=22.93 clamped=0
+Water Level: 22.93 cm, Status: Warning
+Telemetry Published
+PING cycle=65 ping=1 trigger_us=34081078 gap_us=284609 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=65 ping=2 trigger_us=34134469 gap_us=53391 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=65 ping=3 trigger_us=34188469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=65 ping=4 trigger_us=34242469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=65 ping=5 trigger_us=34296469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+CYCLE id=65 start_ms=34081 acquisition_us=269413 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=65 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=66 ping=1 trigger_us=34580179 gap_us=283710 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=66 ping=2 trigger_us=34634469 gap_us=54290 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=66 ping=3 trigger_us=34688469 gap_us=54000 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=66 ping=4 trigger_us=34742469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=66 ping=5 trigger_us=34796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=66 start_ms=34580 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.07
+LEVEL cycle=66 raw_cm=22.93 reported_cm=22.93 clamped=0
+Water Level: 22.93 cm, Status: Warning
+Telemetry Published
+PING cycle=67 ping=1 trigger_us=35081116 gap_us=284647 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=67 ping=2 trigger_us=35135469 gap_us=54353 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=67 ping=3 trigger_us=35189469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=67 ping=4 trigger_us=35243469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=67 ping=5 trigger_us=35297469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+CYCLE id=67 start_ms=35081 acquisition_us=270376 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=67 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=68 ping=1 trigger_us=35580184 gap_us=282715 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=68 ping=2 trigger_us=35634469 gap_us=54285 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=68 ping=3 trigger_us=35688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=68 ping=4 trigger_us=35742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=68 ping=5 trigger_us=35796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=68 start_ms=35580 acquisition_us=270287 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=68 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=69 ping=1 trigger_us=36081033 gap_us=284564 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=69 ping=2 trigger_us=36134469 gap_us=53436 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=69 ping=3 trigger_us=36188469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=69 ping=4 trigger_us=36242469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=69 ping=5 trigger_us=36296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=69 start_ms=36081 acquisition_us=269452 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=69 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=70 ping=1 trigger_us=36580179 gap_us=283710 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=70 ping=2 trigger_us=36634469 gap_us=54290 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=70 ping=3 trigger_us=36688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=70 ping=4 trigger_us=36742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=70 ping=5 trigger_us=36796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=70 start_ms=36580 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=70 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=71 ping=1 trigger_us=37081060 gap_us=284591 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=71 ping=2 trigger_us=37134469 gap_us=53409 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=71 ping=3 trigger_us=37188469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=71 ping=4 trigger_us=37242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=71 ping=5 trigger_us=37296469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=71 start_ms=37081 acquisition_us=269424 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=71 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=72 ping=1 trigger_us=37580199 gap_us=283730 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=72 ping=2 trigger_us=37634469 gap_us=54270 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=72 ping=3 trigger_us=37688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=72 ping=4 trigger_us=37742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=72 ping=5 trigger_us=37796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=72 start_ms=37580 acquisition_us=270272 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=72 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=73 ping=1 trigger_us=38081032 gap_us=284563 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=73 ping=2 trigger_us=38134469 gap_us=53437 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=73 ping=3 trigger_us=38188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=73 ping=4 trigger_us=38242469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=73 ping=5 trigger_us=38296469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+CYCLE id=73 start_ms=38081 acquisition_us=269459 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=73 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=74 ping=1 trigger_us=38580168 gap_us=283699 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=74 ping=2 trigger_us=38634469 gap_us=54301 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=74 ping=3 trigger_us=38688469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=74 ping=4 trigger_us=38742469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=74 ping=5 trigger_us=38796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=74 start_ms=38580 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=74 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=75 ping=1 trigger_us=39081042 gap_us=284573 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=75 ping=2 trigger_us=39134469 gap_us=53427 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=75 ping=3 trigger_us=39188469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=75 ping=4 trigger_us=39242469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=75 ping=5 trigger_us=39296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=75 start_ms=39081 acquisition_us=269449 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=75 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+PING cycle=76 ping=1 trigger_us=39580168 gap_us=283699 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=76 ping=2 trigger_us=39634469 gap_us=54301 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=76 ping=3 trigger_us=39688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=76 ping=4 trigger_us=39742469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=76 ping=5 trigger_us=39796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=76 start_ms=39580 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=76 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=77 ping=1 trigger_us=40081072 gap_us=284603 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=77 ping=2 trigger_us=40134469 gap_us=53397 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=77 ping=3 trigger_us=40188469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=77 ping=4 trigger_us=40242469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=77 ping=5 trigger_us=40296469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=77 start_ms=40081 acquisition_us=269415 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=77 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=78 ping=1 trigger_us=40580145 gap_us=283676 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=78 ping=2 trigger_us=40634469 gap_us=54324 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=78 ping=3 trigger_us=40688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=78 ping=4 trigger_us=40742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=78 ping=5 trigger_us=40796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=78 start_ms=40580 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=78 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=79 ping=1 trigger_us=41081085 gap_us=284616 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=79 ping=2 trigger_us=41134469 gap_us=53384 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=79 ping=3 trigger_us=41188469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=79 ping=4 trigger_us=41242469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=79 ping=5 trigger_us=41296469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=79 start_ms=41081 acquisition_us=269400 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=79 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+PING cycle=80 ping=1 trigger_us=41580190 gap_us=283721 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=80 ping=2 trigger_us=41634469 gap_us=54279 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=80 ping=3 trigger_us=41688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=80 ping=4 trigger_us=41742469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=80 ping=5 trigger_us=41796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=80 start_ms=41580 acquisition_us=270280 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=80 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=81 ping=1 trigger_us=42081092 gap_us=284623 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=81 ping=2 trigger_us=42134469 gap_us=53377 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=81 ping=3 trigger_us=42188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=81 ping=4 trigger_us=42242469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=81 ping=5 trigger_us=42296469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=81 start_ms=42081 acquisition_us=269400 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=81 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+PING cycle=82 ping=1 trigger_us=42580199 gap_us=283730 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=82 ping=2 trigger_us=42634469 gap_us=54270 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=82 ping=3 trigger_us=42688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=82 ping=4 trigger_us=42742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=82 ping=5 trigger_us=42796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=82 start_ms=42580 acquisition_us=270272 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=82 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=83 ping=1 trigger_us=43080845 gap_us=284376 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=83 ping=2 trigger_us=43134469 gap_us=53624 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=83 ping=3 trigger_us=43188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=83 ping=4 trigger_us=43242469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=83 ping=5 trigger_us=43296469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=83 start_ms=43080 acquisition_us=269634 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=83 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=84 ping=1 trigger_us=43580159 gap_us=283690 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=84 ping=2 trigger_us=43634469 gap_us=54310 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=84 ping=3 trigger_us=43688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=84 ping=4 trigger_us=43742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=84 ping=5 trigger_us=43796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=84 start_ms=43580 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=84 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=85 ping=1 trigger_us=44081037 gap_us=284568 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=85 ping=2 trigger_us=44134469 gap_us=53432 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=85 ping=3 trigger_us=44188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=85 ping=4 trigger_us=44242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=85 ping=5 trigger_us=44296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=85 start_ms=44081 acquisition_us=269454 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=85 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=86 ping=1 trigger_us=44580145 gap_us=283676 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=86 ping=2 trigger_us=44634469 gap_us=54324 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=86 ping=3 trigger_us=44688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=86 ping=4 trigger_us=44742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=86 ping=5 trigger_us=44796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=86 start_ms=44580 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=86 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=87 ping=1 trigger_us=45081055 gap_us=284586 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=87 ping=2 trigger_us=45134469 gap_us=53414 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=87 ping=3 trigger_us=45188469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=87 ping=4 trigger_us=45242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=87 ping=5 trigger_us=45296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=87 start_ms=45081 acquisition_us=269428 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=87 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=88 ping=1 trigger_us=45580179 gap_us=283710 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=88 ping=2 trigger_us=45634469 gap_us=54290 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=88 ping=3 trigger_us=45688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=88 ping=4 trigger_us=45742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=88 ping=5 trigger_us=45796469 gap_us=54000 echo_us=11870 cm=203.57 result=ACCEPTED
+CYCLE id=88 start_ms=45580 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=88 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=89 ping=1 trigger_us=46081046 gap_us=284577 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=89 ping=2 trigger_us=46134469 gap_us=53423 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=89 ping=3 trigger_us=46188469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=89 ping=4 trigger_us=46242469 gap_us=54000 echo_us=11871 cm=203.59 result=ACCEPTED
+PING cycle=89 ping=5 trigger_us=46296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=89 start_ms=46081 acquisition_us=269445 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=89 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=90 ping=1 trigger_us=46580179 gap_us=283710 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=90 ping=2 trigger_us=46634469 gap_us=54290 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=90 ping=3 trigger_us=46688469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=90 ping=4 trigger_us=46742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=90 ping=5 trigger_us=46796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=90 start_ms=46580 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=90 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=91 ping=1 trigger_us=47081064 gap_us=284595 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=91 ping=2 trigger_us=47134469 gap_us=53405 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=91 ping=3 trigger_us=47188469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=91 ping=4 trigger_us=47242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=91 ping=5 trigger_us=47296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=91 start_ms=47081 acquisition_us=269427 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=91 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=92 ping=1 trigger_us=47580168 gap_us=283699 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=92 ping=2 trigger_us=47634469 gap_us=54301 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=92 ping=3 trigger_us=47688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=92 ping=4 trigger_us=47742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=92 ping=5 trigger_us=47796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=92 start_ms=47580 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=92 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=93 ping=1 trigger_us=48081102 gap_us=284633 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=93 ping=2 trigger_us=48135469 gap_us=54367 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=93 ping=3 trigger_us=48189469 gap_us=54000 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=93 ping=4 trigger_us=48243469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=93 ping=5 trigger_us=48297469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+CYCLE id=93 start_ms=48081 acquisition_us=270390 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.93
+LEVEL cycle=93 raw_cm=23.07 reported_cm=23.07 clamped=0
+Water Level: 23.07 cm, Status: Warning
+PING cycle=94 ping=1 trigger_us=48580126 gap_us=282657 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=94 ping=2 trigger_us=48634469 gap_us=54343 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=94 ping=3 trigger_us=48688469 gap_us=54000 echo_us=11869 cm=203.55 result=ACCEPTED
+PING cycle=94 ping=4 trigger_us=48742469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=94 ping=5 trigger_us=48796469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+CYCLE id=94 start_ms=48580 acquisition_us=270345 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.93
+LEVEL cycle=94 raw_cm=23.07 reported_cm=23.07 clamped=0
+Water Level: 23.07 cm, Status: Warning
+Telemetry Published
+PING cycle=95 ping=1 trigger_us=49081085 gap_us=284616 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=95 ping=2 trigger_us=49134469 gap_us=53384 echo_us=11869 cm=203.55 result=ACCEPTED
+PING cycle=95 ping=3 trigger_us=49188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=95 ping=4 trigger_us=49242469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=95 ping=5 trigger_us=49296469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=95 start_ms=49081 acquisition_us=269400 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=95 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=96 ping=1 trigger_us=49580138 gap_us=283669 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=96 ping=2 trigger_us=49634469 gap_us=54331 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=96 ping=3 trigger_us=49688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=96 ping=4 trigger_us=49742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=96 ping=5 trigger_us=49796469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=96 start_ms=49580 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=96 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=97 ping=1 trigger_us=50081083 gap_us=284614 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=97 ping=2 trigger_us=50134469 gap_us=53386 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=97 ping=3 trigger_us=50188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=97 ping=4 trigger_us=50242469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=97 ping=5 trigger_us=50296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=97 start_ms=50081 acquisition_us=269405 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=97 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=98 ping=1 trigger_us=50580179 gap_us=283710 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=98 ping=2 trigger_us=50634469 gap_us=54290 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=98 ping=3 trigger_us=50688469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=98 ping=4 trigger_us=50742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=98 ping=5 trigger_us=50796469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=98 start_ms=50580 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=98 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=99 ping=1 trigger_us=51081096 gap_us=284627 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=99 ping=2 trigger_us=51135469 gap_us=54373 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=99 ping=3 trigger_us=51189469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=99 ping=4 trigger_us=51243471 gap_us=54002 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=99 ping=5 trigger_us=51297469 gap_us=53998 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=99 start_ms=51081 acquisition_us=270395 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=99 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=100 ping=1 trigger_us=51580168 gap_us=282699 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=100 ping=2 trigger_us=51634469 gap_us=54301 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=100 ping=3 trigger_us=51688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=100 ping=4 trigger_us=51742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=100 ping=5 trigger_us=51796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=100 start_ms=51580 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=100 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=101 ping=1 trigger_us=52081077 gap_us=284608 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=101 ping=2 trigger_us=52134469 gap_us=53392 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=101 ping=3 trigger_us=52188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=101 ping=4 trigger_us=52242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=101 ping=5 trigger_us=52296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=101 start_ms=52081 acquisition_us=269415 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=101 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=102 ping=1 trigger_us=52580176 gap_us=283707 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=102 ping=2 trigger_us=52634469 gap_us=54293 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=102 ping=3 trigger_us=52688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=102 ping=4 trigger_us=52742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=102 ping=5 trigger_us=52796469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=102 start_ms=52580 acquisition_us=270295 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=102 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=103 ping=1 trigger_us=53081072 gap_us=284603 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=103 ping=2 trigger_us=53134469 gap_us=53397 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=103 ping=3 trigger_us=53188469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=103 ping=4 trigger_us=53242469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=103 ping=5 trigger_us=53296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=103 start_ms=53081 acquisition_us=269412 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=103 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=104 ping=1 trigger_us=53580123 gap_us=283654 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=104 ping=2 trigger_us=53634469 gap_us=54346 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=104 ping=3 trigger_us=53688469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=104 ping=4 trigger_us=53742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=104 ping=5 trigger_us=53796469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+CYCLE id=104 start_ms=53580 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.93
+LEVEL cycle=104 raw_cm=23.07 reported_cm=23.07 clamped=0
+Water Level: 23.07 cm, Status: Warning
+Telemetry Published
+PING cycle=105 ping=1 trigger_us=54081068 gap_us=284599 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=105 ping=2 trigger_us=54134469 gap_us=53401 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=105 ping=3 trigger_us=54188469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=105 ping=4 trigger_us=54242469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=105 ping=5 trigger_us=54296469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+CYCLE id=105 start_ms=54081 acquisition_us=269417 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.93
+LEVEL cycle=105 raw_cm=23.07 reported_cm=23.07 clamped=0
+Water Level: 23.07 cm, Status: Warning
+PING cycle=106 ping=1 trigger_us=54580190 gap_us=283721 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=106 ping=2 trigger_us=54634469 gap_us=54279 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=106 ping=3 trigger_us=54688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=106 ping=4 trigger_us=54742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=106 ping=5 trigger_us=54796469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=106 start_ms=54580 acquisition_us=270280 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=106 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=107 ping=1 trigger_us=55081126 gap_us=284657 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=107 ping=2 trigger_us=55135469 gap_us=54343 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=107 ping=3 trigger_us=55189469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=107 ping=4 trigger_us=55243469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=107 ping=5 trigger_us=55297469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=107 start_ms=55081 acquisition_us=270365 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=107 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=108 ping=1 trigger_us=55580190 gap_us=282721 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=108 ping=2 trigger_us=55634469 gap_us=54279 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=108 ping=3 trigger_us=55688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=108 ping=4 trigger_us=55742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=108 ping=5 trigger_us=55796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=108 start_ms=55580 acquisition_us=270280 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=108 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=109 ping=1 trigger_us=56081018 gap_us=284549 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=109 ping=2 trigger_us=56134469 gap_us=53451 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=109 ping=3 trigger_us=56188469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=109 ping=4 trigger_us=56242469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=109 ping=5 trigger_us=56296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=109 start_ms=56080 acquisition_us=269473 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=109 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=110 ping=1 trigger_us=56580138 gap_us=283669 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=110 ping=2 trigger_us=56634469 gap_us=54331 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=110 ping=3 trigger_us=56688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=110 ping=4 trigger_us=56742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=110 ping=5 trigger_us=56796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=110 start_ms=56580 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=110 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=111 ping=1 trigger_us=57081139 gap_us=284670 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=111 ping=2 trigger_us=57135469 gap_us=54330 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=111 ping=3 trigger_us=57189469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=111 ping=4 trigger_us=57243469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=111 ping=5 trigger_us=57297469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=111 start_ms=57081 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=111 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=112 ping=1 trigger_us=57580145 gap_us=282676 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=112 ping=2 trigger_us=57634469 gap_us=54324 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=112 ping=3 trigger_us=57688471 gap_us=54002 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=112 ping=4 trigger_us=57742469 gap_us=53998 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=112 ping=5 trigger_us=57796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=112 start_ms=57580 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=112 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=113 ping=1 trigger_us=58081059 gap_us=284590 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=113 ping=2 trigger_us=58134469 gap_us=53410 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=113 ping=3 trigger_us=58188469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=113 ping=4 trigger_us=58242469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=113 ping=5 trigger_us=58296469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=113 start_ms=58081 acquisition_us=269428 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=113 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=114 ping=1 trigger_us=58580179 gap_us=283710 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=114 ping=2 trigger_us=58634469 gap_us=54290 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=114 ping=3 trigger_us=58688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=114 ping=4 trigger_us=58742469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=114 ping=5 trigger_us=58796469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=114 start_ms=58580 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=114 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=115 ping=1 trigger_us=59081096 gap_us=284627 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=115 ping=2 trigger_us=59135469 gap_us=54373 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=115 ping=3 trigger_us=59189469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=115 ping=4 trigger_us=59243469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=115 ping=5 trigger_us=59297469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+CYCLE id=115 start_ms=59081 acquisition_us=270395 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=115 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=116 ping=1 trigger_us=59580145 gap_us=282676 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=116 ping=2 trigger_us=59634469 gap_us=54324 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=116 ping=3 trigger_us=59688469 gap_us=54000 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=116 ping=4 trigger_us=59742469 gap_us=54000 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=116 ping=5 trigger_us=59796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=116 start_ms=59580 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=116 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=117 ping=1 trigger_us=60081046 gap_us=284577 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=117 ping=2 trigger_us=60134469 gap_us=53423 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=117 ping=3 trigger_us=60188469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=117 ping=4 trigger_us=60242469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=117 ping=5 trigger_us=60296469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=117 start_ms=60081 acquisition_us=269445 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=117 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=118 ping=1 trigger_us=60580190 gap_us=283721 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=118 ping=2 trigger_us=60634469 gap_us=54279 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=118 ping=3 trigger_us=60688469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=118 ping=4 trigger_us=60742469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=118 ping=5 trigger_us=60796469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=118 start_ms=60580 acquisition_us=270280 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=118 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+Telemetry Published
+PING cycle=119 ping=1 trigger_us=61081033 gap_us=284564 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=119 ping=2 trigger_us=61134469 gap_us=53436 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=119 ping=3 trigger_us=61188469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=119 ping=4 trigger_us=61242469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=119 ping=5 trigger_us=61296469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+CYCLE id=119 start_ms=61081 acquisition_us=269458 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=119 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=120 ping=1 trigger_us=61580180 gap_us=283711 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=120 ping=2 trigger_us=61634469 gap_us=54289 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=120 ping=3 trigger_us=61688472 gap_us=54003 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=120 ping=4 trigger_us=61742469 gap_us=53997 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=120 ping=5 trigger_us=61796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=120 start_ms=61580 acquisition_us=270291 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=120 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=121 ping=1 trigger_us=62081011 gap_us=284542 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=121 ping=2 trigger_us=62134469 gap_us=53458 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=121 ping=3 trigger_us=62188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=121 ping=4 trigger_us=62242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=121 ping=5 trigger_us=62296471 gap_us=54002 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=121 start_ms=62080 acquisition_us=269477 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=121 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=122 ping=1 trigger_us=62580168 gap_us=283697 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=122 ping=2 trigger_us=62634469 gap_us=54301 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=122 ping=3 trigger_us=62688469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=122 ping=4 trigger_us=62742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=122 ping=5 trigger_us=62796469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=122 start_ms=62580 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=122 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=123 ping=1 trigger_us=63081090 gap_us=284621 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=123 ping=2 trigger_us=63134469 gap_us=53379 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=123 ping=3 trigger_us=63188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=123 ping=4 trigger_us=63242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=123 ping=5 trigger_us=63296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=123 start_ms=63081 acquisition_us=269393 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=123 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=124 ping=1 trigger_us=63580199 gap_us=283730 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=124 ping=2 trigger_us=63634471 gap_us=54272 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=124 ping=3 trigger_us=63688469 gap_us=53998 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=124 ping=4 trigger_us=63742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=124 ping=5 trigger_us=63796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=124 start_ms=63580 acquisition_us=270272 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=124 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=125 ping=1 trigger_us=64081089 gap_us=284620 echo_us=11872 cm=203.60 result=ACCEPTED
+PING cycle=125 ping=2 trigger_us=64134469 gap_us=53380 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=125 ping=3 trigger_us=64188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=125 ping=4 trigger_us=64242472 gap_us=54003 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=125 ping=5 trigger_us=64296469 gap_us=53997 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=125 start_ms=64081 acquisition_us=269401 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=125 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=126 ping=1 trigger_us=64580172 gap_us=283703 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=126 ping=2 trigger_us=64634469 gap_us=54297 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=126 ping=3 trigger_us=64688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=126 ping=4 trigger_us=64742469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=126 ping=5 trigger_us=64796469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=126 start_ms=64580 acquisition_us=270299 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=126 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=127 ping=1 trigger_us=65081098 gap_us=284629 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=127 ping=2 trigger_us=65135469 gap_us=54371 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=127 ping=3 trigger_us=65189469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=127 ping=4 trigger_us=65243469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=127 ping=5 trigger_us=65297469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=127 start_ms=65081 acquisition_us=270394 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=127 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=128 ping=1 trigger_us=65580211 gap_us=282742 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=128 ping=2 trigger_us=65634469 gap_us=54258 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=128 ping=3 trigger_us=65688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=128 ping=4 trigger_us=65742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=128 ping=5 trigger_us=65796469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=128 start_ms=65580 acquisition_us=270263 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=128 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=129 ping=1 trigger_us=66081052 gap_us=284583 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=129 ping=2 trigger_us=66134469 gap_us=53417 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=129 ping=3 trigger_us=66188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=129 ping=4 trigger_us=66242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=129 ping=5 trigger_us=66296471 gap_us=54002 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=129 start_ms=66081 acquisition_us=269432 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=129 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=130 ping=1 trigger_us=66580123 gap_us=283652 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=130 ping=2 trigger_us=66634469 gap_us=54346 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=130 ping=3 trigger_us=66688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=130 ping=4 trigger_us=66742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=130 ping=5 trigger_us=66796469 gap_us=54000 echo_us=11874 cm=203.64 result=ACCEPTED
+CYCLE id=130 start_ms=66580 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=130 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=131 ping=1 trigger_us=67081080 gap_us=284611 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=131 ping=2 trigger_us=67134469 gap_us=53389 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=131 ping=3 trigger_us=67188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=131 ping=4 trigger_us=67242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=131 ping=5 trigger_us=67296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=131 start_ms=67081 acquisition_us=269407 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=131 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=132 ping=1 trigger_us=67580168 gap_us=283699 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=132 ping=2 trigger_us=67634469 gap_us=54301 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=132 ping=3 trigger_us=67688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=132 ping=4 trigger_us=67742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=132 ping=5 trigger_us=67796469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+CYCLE id=132 start_ms=67580 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=132 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=133 ping=1 trigger_us=68081077 gap_us=284608 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=133 ping=2 trigger_us=68134469 gap_us=53392 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=133 ping=3 trigger_us=68188469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=133 ping=4 trigger_us=68242471 gap_us=54002 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=133 ping=5 trigger_us=68296469 gap_us=53998 echo_us=11869 cm=203.55 result=ACCEPTED
+CYCLE id=133 start_ms=68081 acquisition_us=269415 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.93
+LEVEL cycle=133 raw_cm=23.07 reported_cm=23.07 clamped=0
+Water Level: 23.07 cm, Status: Warning
+PING cycle=134 ping=1 trigger_us=68580168 gap_us=283699 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=134 ping=2 trigger_us=68634469 gap_us=54301 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=134 ping=3 trigger_us=68688469 gap_us=54000 echo_us=11870 cm=203.57 result=ACCEPTED
+PING cycle=134 ping=4 trigger_us=68742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=134 ping=5 trigger_us=68796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=134 start_ms=68580 acquisition_us=270307 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=134 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=135 ping=1 trigger_us=69081121 gap_us=284652 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=135 ping=2 trigger_us=69135469 gap_us=54348 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=135 ping=3 trigger_us=69189469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=135 ping=4 trigger_us=69243469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=135 ping=5 trigger_us=69297469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=135 start_ms=69081 acquisition_us=270370 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.93
+LEVEL cycle=135 raw_cm=23.07 reported_cm=23.07 clamped=0
+Water Level: 23.07 cm, Status: Warning
+PING cycle=136 ping=1 trigger_us=69580147 gap_us=282678 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=136 ping=2 trigger_us=69634469 gap_us=54322 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=136 ping=3 trigger_us=69688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=136 ping=4 trigger_us=69742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=136 ping=5 trigger_us=69796469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=136 start_ms=69580 acquisition_us=270323 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=136 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=137 ping=1 trigger_us=70081009 gap_us=284540 echo_us=11869 cm=203.55 result=ACCEPTED
+PING cycle=137 ping=2 trigger_us=70134469 gap_us=53460 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=137 ping=3 trigger_us=70188472 gap_us=54003 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=137 ping=4 trigger_us=70242469 gap_us=53997 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=137 ping=5 trigger_us=70296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=137 start_ms=70080 acquisition_us=269483 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=137 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+PING cycle=138 ping=1 trigger_us=70580123 gap_us=283654 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=138 ping=2 trigger_us=70634469 gap_us=54346 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=138 ping=3 trigger_us=70688469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=138 ping=4 trigger_us=70742469 gap_us=54000 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=138 ping=5 trigger_us=70796469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=138 start_ms=70580 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.91
+LEVEL cycle=138 raw_cm=23.09 reported_cm=23.09 clamped=0
+Water Level: 23.09 cm, Status: Warning
+Telemetry Published
+PING cycle=139 ping=1 trigger_us=71081092 gap_us=284623 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=139 ping=2 trigger_us=71134469 gap_us=53377 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=139 ping=3 trigger_us=71188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=139 ping=4 trigger_us=71242469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=139 ping=5 trigger_us=71296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=139 start_ms=71081 acquisition_us=269392 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=139 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=140 ping=1 trigger_us=71580159 gap_us=283690 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=140 ping=2 trigger_us=71634469 gap_us=54310 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=140 ping=3 trigger_us=71688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=140 ping=4 trigger_us=71742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=140 ping=5 trigger_us=71796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=140 start_ms=71580 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=140 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=141 ping=1 trigger_us=72081059 gap_us=284590 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=141 ping=2 trigger_us=72134469 gap_us=53410 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=141 ping=3 trigger_us=72188469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=141 ping=4 trigger_us=72242469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=141 ping=5 trigger_us=72296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=141 start_ms=72081 acquisition_us=269433 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=141 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=142 ping=1 trigger_us=72580199 gap_us=283730 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=142 ping=2 trigger_us=72634469 gap_us=54270 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=142 ping=3 trigger_us=72688469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=142 ping=4 trigger_us=72742469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=142 ping=5 trigger_us=72796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=142 start_ms=72580 acquisition_us=270275 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=142 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=143 ping=1 trigger_us=73081095 gap_us=284626 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=143 ping=2 trigger_us=73134468 gap_us=53373 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=143 ping=3 trigger_us=73188469 gap_us=54001 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=143 ping=4 trigger_us=73242469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=143 ping=5 trigger_us=73296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=143 start_ms=73081 acquisition_us=269396 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=143 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=144 ping=1 trigger_us=73580199 gap_us=283730 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=144 ping=2 trigger_us=73634469 gap_us=54270 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=144 ping=3 trigger_us=73688469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=144 ping=4 trigger_us=73742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=144 ping=5 trigger_us=73796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=144 start_ms=73580 acquisition_us=270272 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=144 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=145 ping=1 trigger_us=74081098 gap_us=284629 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=145 ping=2 trigger_us=74135469 gap_us=54371 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=145 ping=3 trigger_us=74189469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=145 ping=4 trigger_us=74243469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=145 ping=5 trigger_us=74297469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=145 start_ms=74081 acquisition_us=270394 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=145 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=146 ping=1 trigger_us=74580199 gap_us=282730 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=146 ping=2 trigger_us=74634469 gap_us=54270 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=146 ping=3 trigger_us=74688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=146 ping=4 trigger_us=74742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=146 ping=5 trigger_us=74796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=146 start_ms=74580 acquisition_us=270272 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=146 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=147 ping=1 trigger_us=75081039 gap_us=284570 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=147 ping=2 trigger_us=75134469 gap_us=53430 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=147 ping=3 trigger_us=75188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=147 ping=4 trigger_us=75242469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=147 ping=5 trigger_us=75296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=147 start_ms=75081 acquisition_us=269446 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=147 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=148 ping=1 trigger_us=75580138 gap_us=283669 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=148 ping=2 trigger_us=75634469 gap_us=54331 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=148 ping=3 trigger_us=75688469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=148 ping=4 trigger_us=75742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=148 ping=5 trigger_us=75796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=148 start_ms=75580 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=148 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=149 ping=1 trigger_us=76081106 gap_us=284637 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=149 ping=2 trigger_us=76135469 gap_us=54363 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=149 ping=3 trigger_us=76189469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=149 ping=4 trigger_us=76243469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=149 ping=5 trigger_us=76297469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=149 start_ms=76081 acquisition_us=270386 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=149 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=150 ping=1 trigger_us=76580190 gap_us=282721 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=150 ping=2 trigger_us=76634469 gap_us=54279 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=150 ping=3 trigger_us=76688469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=150 ping=4 trigger_us=76742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=150 ping=5 trigger_us=76796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=150 start_ms=76580 acquisition_us=270280 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=150 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=151 ping=1 trigger_us=77081092 gap_us=284623 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=151 ping=2 trigger_us=77134469 gap_us=53377 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=151 ping=3 trigger_us=77188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=151 ping=4 trigger_us=77242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=151 ping=5 trigger_us=77296469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=151 start_ms=77081 acquisition_us=269399 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=151 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=152 ping=1 trigger_us=77580145 gap_us=283676 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=152 ping=2 trigger_us=77634469 gap_us=54324 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=152 ping=3 trigger_us=77688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=152 ping=4 trigger_us=77742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=152 ping=5 trigger_us=77796469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=152 start_ms=77580 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=152 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=153 ping=1 trigger_us=78081037 gap_us=284568 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=153 ping=2 trigger_us=78134469 gap_us=53432 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=153 ping=3 trigger_us=78188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=153 ping=4 trigger_us=78242469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=153 ping=5 trigger_us=78296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=153 start_ms=78081 acquisition_us=269455 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=153 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=154 ping=1 trigger_us=78580149 gap_us=283680 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=154 ping=2 trigger_us=78634469 gap_us=54320 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=154 ping=3 trigger_us=78688469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=154 ping=4 trigger_us=78742469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=154 ping=5 trigger_us=78796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=154 start_ms=78580 acquisition_us=270321 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=154 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=155 ping=1 trigger_us=79081047 gap_us=284578 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=155 ping=2 trigger_us=79134469 gap_us=53422 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=155 ping=3 trigger_us=79188469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=155 ping=4 trigger_us=79242469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=155 ping=5 trigger_us=79296469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=155 start_ms=79081 acquisition_us=269437 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=155 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=156 ping=1 trigger_us=79580123 gap_us=283654 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=156 ping=2 trigger_us=79634469 gap_us=54346 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=156 ping=3 trigger_us=79688469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=156 ping=4 trigger_us=79742469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=156 ping=5 trigger_us=79796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=156 start_ms=79580 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=156 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=157 ping=1 trigger_us=80081085 gap_us=284616 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=157 ping=2 trigger_us=80134469 gap_us=53384 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=157 ping=3 trigger_us=80188469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=157 ping=4 trigger_us=80242469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=157 ping=5 trigger_us=80296469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=157 start_ms=80081 acquisition_us=269405 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=157 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=158 ping=1 trigger_us=80580116 gap_us=283647 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=158 ping=2 trigger_us=80634469 gap_us=54353 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=158 ping=3 trigger_us=80688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=158 ping=4 trigger_us=80742469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=158 ping=5 trigger_us=80796469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=158 start_ms=80580 acquisition_us=270355 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=158 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=159 ping=1 trigger_us=81081035 gap_us=284566 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=159 ping=2 trigger_us=81134469 gap_us=53434 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=159 ping=3 trigger_us=81188469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=159 ping=4 trigger_us=81242469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=159 ping=5 trigger_us=81296469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=159 start_ms=81081 acquisition_us=269457 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=159 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=160 ping=1 trigger_us=81580138 gap_us=283669 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=160 ping=2 trigger_us=81634469 gap_us=54331 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=160 ping=3 trigger_us=81688469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=160 ping=4 trigger_us=81742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=160 ping=5 trigger_us=81796469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=160 start_ms=81580 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=160 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=161 ping=1 trigger_us=82081099 gap_us=284630 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=161 ping=2 trigger_us=82135469 gap_us=54370 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=161 ping=3 trigger_us=82189469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=161 ping=4 trigger_us=82243469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=161 ping=5 trigger_us=82297469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=161 start_ms=82081 acquisition_us=270393 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=161 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=162 ping=1 trigger_us=82580126 gap_us=282657 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=162 ping=2 trigger_us=82634469 gap_us=54343 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=162 ping=3 trigger_us=82688469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=162 ping=4 trigger_us=82742469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=162 ping=5 trigger_us=82796469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=162 start_ms=82580 acquisition_us=270345 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=162 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=163 ping=1 trigger_us=83112846 gap_us=316377 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=163 ping=2 trigger_us=83166469 gap_us=53623 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=163 ping=3 trigger_us=83220469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=163 ping=4 trigger_us=83274469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=163 ping=5 trigger_us=83328469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=163 start_ms=83112 acquisition_us=269634 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=163 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=164 ping=1 trigger_us=83612141 gap_us=283672 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=164 ping=2 trigger_us=83666469 gap_us=54328 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=164 ping=3 trigger_us=83720469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=164 ping=4 trigger_us=83774472 gap_us=54003 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=164 ping=5 trigger_us=83828469 gap_us=53997 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=164 start_ms=83612 acquisition_us=270330 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=164 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=165 ping=1 trigger_us=84112204 gap_us=283735 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=165 ping=2 trigger_us=84166469 gap_us=54265 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=165 ping=3 trigger_us=84220469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=165 ping=4 trigger_us=84274471 gap_us=54002 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=165 ping=5 trigger_us=84328469 gap_us=53998 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=165 start_ms=84112 acquisition_us=270276 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=165 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=166 ping=1 trigger_us=84612159 gap_us=283690 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=166 ping=2 trigger_us=84666469 gap_us=54310 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=166 ping=3 trigger_us=84720469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=166 ping=4 trigger_us=84774472 gap_us=54003 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=166 ping=5 trigger_us=84828469 gap_us=53997 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=166 start_ms=84612 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=166 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=167 ping=1 trigger_us=85112204 gap_us=283735 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=167 ping=2 trigger_us=85166469 gap_us=54265 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=167 ping=3 trigger_us=85220469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=167 ping=4 trigger_us=85274473 gap_us=54004 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=167 ping=5 trigger_us=85328469 gap_us=53996 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=167 start_ms=85112 acquisition_us=270276 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=167 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=168 ping=1 trigger_us=85612123 gap_us=283654 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=168 ping=2 trigger_us=85666469 gap_us=54346 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=168 ping=3 trigger_us=85720469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=168 ping=4 trigger_us=85774472 gap_us=54003 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=168 ping=5 trigger_us=85828469 gap_us=53997 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=168 start_ms=85612 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=168 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=169 ping=1 trigger_us=86112213 gap_us=283744 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=169 ping=2 trigger_us=86166469 gap_us=54256 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=169 ping=3 trigger_us=86220469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=169 ping=4 trigger_us=86274471 gap_us=54002 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=169 ping=5 trigger_us=86328469 gap_us=53998 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=169 start_ms=86112 acquisition_us=270267 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=169 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=170 ping=1 trigger_us=86612159 gap_us=283690 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=170 ping=2 trigger_us=86666469 gap_us=54310 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=170 ping=3 trigger_us=86720469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=170 ping=4 trigger_us=86774472 gap_us=54003 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=170 ping=5 trigger_us=86828469 gap_us=53997 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=170 start_ms=86612 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=170 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=171 ping=1 trigger_us=87112213 gap_us=283744 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=171 ping=2 trigger_us=87166469 gap_us=54256 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=171 ping=3 trigger_us=87220469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=171 ping=4 trigger_us=87274473 gap_us=54004 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=171 ping=5 trigger_us=87328469 gap_us=53996 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=171 start_ms=87112 acquisition_us=270267 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=171 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=172 ping=1 trigger_us=87612123 gap_us=283654 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=172 ping=2 trigger_us=87666469 gap_us=54346 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=172 ping=3 trigger_us=87720469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=172 ping=4 trigger_us=87774473 gap_us=54004 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=172 ping=5 trigger_us=87828469 gap_us=53996 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=172 start_ms=87612 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=172 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=173 ping=1 trigger_us=88112131 gap_us=283662 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=173 ping=2 trigger_us=88166469 gap_us=54338 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=173 ping=3 trigger_us=88220469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=173 ping=4 trigger_us=88274471 gap_us=54002 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=173 ping=5 trigger_us=88328469 gap_us=53998 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=173 start_ms=88112 acquisition_us=270349 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=173 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=174 ping=1 trigger_us=88612159 gap_us=283690 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=174 ping=2 trigger_us=88666469 gap_us=54310 echo_us=11873 cm=203.62 result=ACCEPTED
+PING cycle=174 ping=3 trigger_us=88720469 gap_us=54000 echo_us=11871 cm=203.59 result=ACCEPTED
+PING cycle=174 ping=4 trigger_us=88774472 gap_us=54003 echo_us=11873 cm=203.62 result=ACCEPTED
+PING cycle=174 ping=5 trigger_us=88828469 gap_us=53997 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=174 start_ms=88612 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.62
+LEVEL cycle=174 raw_cm=23.38 reported_cm=23.38 clamped=0
+Water Level: 23.38 cm, Status: Warning
+Telemetry Published
+PING cycle=175 ping=1 trigger_us=89112173 gap_us=283704 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=175 ping=2 trigger_us=89166469 gap_us=54296 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=175 ping=3 trigger_us=89220469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=175 ping=4 trigger_us=89274471 gap_us=54002 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=175 ping=5 trigger_us=89328469 gap_us=53998 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=175 start_ms=89112 acquisition_us=270307 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=175 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=176 ping=1 trigger_us=89612168 gap_us=283699 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=176 ping=2 trigger_us=89666469 gap_us=54301 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=176 ping=3 trigger_us=89720469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=176 ping=4 trigger_us=89774472 gap_us=54003 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=176 ping=5 trigger_us=89828469 gap_us=53997 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=176 start_ms=89612 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=176 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=177 ping=1 trigger_us=90112193 gap_us=283724 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=177 ping=2 trigger_us=90166469 gap_us=54276 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=177 ping=3 trigger_us=90220469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=177 ping=4 trigger_us=90274471 gap_us=54002 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=177 ping=5 trigger_us=90328469 gap_us=53998 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=177 start_ms=90112 acquisition_us=270287 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=177 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=178 ping=1 trigger_us=90612159 gap_us=283690 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=178 ping=2 trigger_us=90666469 gap_us=54310 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=178 ping=3 trigger_us=90720469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=178 ping=4 trigger_us=90774472 gap_us=54003 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=178 ping=5 trigger_us=90828469 gap_us=53997 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=178 start_ms=90612 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=178 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=179 ping=1 trigger_us=91112152 gap_us=283683 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=179 ping=2 trigger_us=91166469 gap_us=54317 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=179 ping=3 trigger_us=91220469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=179 ping=4 trigger_us=91274471 gap_us=54002 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=179 ping=5 trigger_us=91328469 gap_us=53998 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=179 start_ms=91112 acquisition_us=270328 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=179 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=180 ping=1 trigger_us=91612138 gap_us=283669 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=180 ping=2 trigger_us=91666469 gap_us=54331 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=180 ping=3 trigger_us=91720469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=180 ping=4 trigger_us=91774473 gap_us=54004 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=180 ping=5 trigger_us=91828469 gap_us=53996 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=180 start_ms=91612 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=180 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=181 ping=1 trigger_us=92112213 gap_us=283744 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=181 ping=2 trigger_us=92166469 gap_us=54256 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=181 ping=3 trigger_us=92220469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=181 ping=4 trigger_us=92274471 gap_us=54002 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=181 ping=5 trigger_us=92328469 gap_us=53998 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=181 start_ms=92112 acquisition_us=270267 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=181 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=182 ping=1 trigger_us=92612190 gap_us=283721 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=182 ping=2 trigger_us=92666469 gap_us=54279 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=182 ping=3 trigger_us=92720469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=182 ping=4 trigger_us=92774472 gap_us=54003 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=182 ping=5 trigger_us=92828469 gap_us=53997 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=182 start_ms=92612 acquisition_us=270280 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=182 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=183 ping=1 trigger_us=93112173 gap_us=283704 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=183 ping=2 trigger_us=93166469 gap_us=54296 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=183 ping=3 trigger_us=93220469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=183 ping=4 trigger_us=93274471 gap_us=54002 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=183 ping=5 trigger_us=93328469 gap_us=53998 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=183 start_ms=93112 acquisition_us=270307 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=183 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=184 ping=1 trigger_us=93612145 gap_us=283676 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=184 ping=2 trigger_us=93666469 gap_us=54324 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=184 ping=3 trigger_us=93720469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=184 ping=4 trigger_us=93774472 gap_us=54003 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=184 ping=5 trigger_us=93828469 gap_us=53997 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=184 start_ms=93612 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=184 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=185 ping=1 trigger_us=94112217 gap_us=283748 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=185 ping=2 trigger_us=94166469 gap_us=54252 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=185 ping=3 trigger_us=94220469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=185 ping=4 trigger_us=94274471 gap_us=54002 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=185 ping=5 trigger_us=94328469 gap_us=53998 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=185 start_ms=94112 acquisition_us=270263 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=185 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=186 ping=1 trigger_us=94612145 gap_us=283676 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=186 ping=2 trigger_us=94666469 gap_us=54324 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=186 ping=3 trigger_us=94720469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=186 ping=4 trigger_us=94774472 gap_us=54003 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=186 ping=5 trigger_us=94828469 gap_us=53997 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=186 start_ms=94612 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=186 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=187 ping=1 trigger_us=95112193 gap_us=283724 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=187 ping=2 trigger_us=95166469 gap_us=54276 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=187 ping=3 trigger_us=95220469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=187 ping=4 trigger_us=95274470 gap_us=54001 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=187 ping=5 trigger_us=95328469 gap_us=53999 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=187 start_ms=95112 acquisition_us=270287 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=187 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=188 ping=1 trigger_us=95612123 gap_us=283654 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=188 ping=2 trigger_us=95666469 gap_us=54346 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=188 ping=3 trigger_us=95720469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=188 ping=4 trigger_us=95774472 gap_us=54003 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=188 ping=5 trigger_us=95828469 gap_us=53997 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=188 start_ms=95612 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=188 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=189 ping=1 trigger_us=96112152 gap_us=283683 echo_us=11874 cm=203.64 result=ACCEPTED
+PING cycle=189 ping=2 trigger_us=96166469 gap_us=54317 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=189 ping=3 trigger_us=96220469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=189 ping=4 trigger_us=96274471 gap_us=54002 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=189 ping=5 trigger_us=96328469 gap_us=53998 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=189 start_ms=96112 acquisition_us=270328 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=189 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=190 ping=1 trigger_us=96612148 gap_us=283679 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=190 ping=2 trigger_us=96666469 gap_us=54321 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=190 ping=3 trigger_us=96720469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=190 ping=4 trigger_us=96774472 gap_us=54003 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=190 ping=5 trigger_us=96828469 gap_us=53997 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=190 start_ms=96612 acquisition_us=270323 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=190 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=191 ping=1 trigger_us=97112212 gap_us=283743 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=191 ping=2 trigger_us=97166469 gap_us=54257 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=191 ping=3 trigger_us=97220469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=191 ping=4 trigger_us=97274471 gap_us=54002 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=191 ping=5 trigger_us=97328469 gap_us=53998 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=191 start_ms=97112 acquisition_us=270268 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=191 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=192 ping=1 trigger_us=97612138 gap_us=283669 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=192 ping=2 trigger_us=97666469 gap_us=54331 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=192 ping=3 trigger_us=97720469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=192 ping=4 trigger_us=97774472 gap_us=54003 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=192 ping=5 trigger_us=97828469 gap_us=53997 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=192 start_ms=97612 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=192 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=193 ping=1 trigger_us=98112182 gap_us=283713 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=193 ping=2 trigger_us=98166469 gap_us=54287 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=193 ping=3 trigger_us=98220469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=193 ping=4 trigger_us=98274473 gap_us=54004 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=193 ping=5 trigger_us=98328469 gap_us=53996 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=193 start_ms=98112 acquisition_us=270298 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=193 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=194 ping=1 trigger_us=98612116 gap_us=283647 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=194 ping=2 trigger_us=98666469 gap_us=54353 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=194 ping=3 trigger_us=98720469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=194 ping=4 trigger_us=98774472 gap_us=54003 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=194 ping=5 trigger_us=98828469 gap_us=53997 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=194 start_ms=98612 acquisition_us=270355 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=194 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=195 ping=1 trigger_us=99112126 gap_us=283657 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=195 ping=2 trigger_us=99166469 gap_us=54343 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=195 ping=3 trigger_us=99220469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=195 ping=4 trigger_us=99274471 gap_us=54002 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=195 ping=5 trigger_us=99328469 gap_us=53998 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=195 start_ms=99112 acquisition_us=270354 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=195 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=196 ping=1 trigger_us=99612138 gap_us=283669 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=196 ping=2 trigger_us=99666469 gap_us=54331 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=196 ping=3 trigger_us=99720469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=196 ping=4 trigger_us=99774473 gap_us=54004 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=196 ping=5 trigger_us=99828469 gap_us=53996 echo_us=11873 cm=203.62 result=ACCEPTED
+CYCLE id=196 start_ms=99612 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=196 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=197 ping=1 trigger_us=100112185 gap_us=283716 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=197 ping=2 trigger_us=100166469 gap_us=54284 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=197 ping=3 trigger_us=100220469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=197 ping=4 trigger_us=100274471 gap_us=54002 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=197 ping=5 trigger_us=100328469 gap_us=53998 echo_us=11874 cm=203.64 result=ACCEPTED
+CYCLE id=197 start_ms=100112 acquisition_us=270295 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=197 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=198 ping=1 trigger_us=100612138 gap_us=283669 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=198 ping=2 trigger_us=100666469 gap_us=54331 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=198 ping=3 trigger_us=100720469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=198 ping=4 trigger_us=100774472 gap_us=54003 echo_us=11875 cm=203.66 result=ACCEPTED
+PING cycle=198 ping=5 trigger_us=100828469 gap_us=53997 echo_us=11873 cm=203.62 result=ACCEPTED
+CYCLE id=198 start_ms=100612 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=198 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=199 ping=1 trigger_us=101112140 gap_us=283671 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=199 ping=2 trigger_us=101166469 gap_us=54329 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=199 ping=3 trigger_us=101220469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=199 ping=4 trigger_us=101274469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=199 ping=5 trigger_us=101328469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=199 start_ms=101112 acquisition_us=270340 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=199 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=200 ping=1 trigger_us=101612168 gap_us=283699 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=200 ping=2 trigger_us=101666469 gap_us=54301 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=200 ping=3 trigger_us=101720469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=200 ping=4 trigger_us=101774469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=200 ping=5 trigger_us=101828469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=200 start_ms=101612 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=200 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=201 ping=1 trigger_us=102112173 gap_us=283704 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=201 ping=2 trigger_us=102166469 gap_us=54296 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=201 ping=3 trigger_us=102220469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=201 ping=4 trigger_us=102274469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=201 ping=5 trigger_us=102328469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=201 start_ms=102112 acquisition_us=270307 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=201 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=202 ping=1 trigger_us=102612123 gap_us=283654 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=202 ping=2 trigger_us=102666469 gap_us=54346 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=202 ping=3 trigger_us=102720469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=202 ping=4 trigger_us=102774469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=202 ping=5 trigger_us=102828469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=202 start_ms=102612 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=202 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=203 ping=1 trigger_us=103112198 gap_us=283729 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=203 ping=2 trigger_us=103166469 gap_us=54271 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=203 ping=3 trigger_us=103220469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=203 ping=4 trigger_us=103274469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=203 ping=5 trigger_us=103328469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=203 start_ms=103112 acquisition_us=270282 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=203 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=204 ping=1 trigger_us=103612145 gap_us=283676 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=204 ping=2 trigger_us=103666468 gap_us=54323 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=204 ping=3 trigger_us=103720469 gap_us=54001 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=204 ping=4 trigger_us=103774469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=204 ping=5 trigger_us=103828469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=204 start_ms=103612 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=204 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=205 ping=1 trigger_us=104112152 gap_us=283683 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=205 ping=2 trigger_us=104166469 gap_us=54317 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=205 ping=3 trigger_us=104220469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=205 ping=4 trigger_us=104274469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=205 ping=5 trigger_us=104328469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=205 start_ms=104112 acquisition_us=270328 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=205 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=206 ping=1 trigger_us=104612145 gap_us=283676 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=206 ping=2 trigger_us=104666469 gap_us=54324 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=206 ping=3 trigger_us=104720469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=206 ping=4 trigger_us=104774469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=206 ping=5 trigger_us=104828469 gap_us=54000 echo_us=11874 cm=203.64 result=ACCEPTED
+CYCLE id=206 start_ms=104612 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=206 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=207 ping=1 trigger_us=105112198 gap_us=283729 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=207 ping=2 trigger_us=105166469 gap_us=54271 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=207 ping=3 trigger_us=105220469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=207 ping=4 trigger_us=105274469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=207 ping=5 trigger_us=105328469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=207 start_ms=105112 acquisition_us=270282 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=207 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=208 ping=1 trigger_us=105612133 gap_us=283664 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=208 ping=2 trigger_us=105666469 gap_us=54336 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=208 ping=3 trigger_us=105720469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=208 ping=4 trigger_us=105774469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=208 ping=5 trigger_us=105828469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=208 start_ms=105612 acquisition_us=270339 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=208 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=209 ping=1 trigger_us=106112197 gap_us=283728 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=209 ping=2 trigger_us=106166469 gap_us=54272 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=209 ping=3 trigger_us=106220469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=209 ping=4 trigger_us=106274469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=209 ping=5 trigger_us=106328469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=209 start_ms=106112 acquisition_us=270289 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=209 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=210 ping=1 trigger_us=106612159 gap_us=283690 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=210 ping=2 trigger_us=106665469 gap_us=53310 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=210 ping=3 trigger_us=106719469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=210 ping=4 trigger_us=106773469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=210 ping=5 trigger_us=106827469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=210 start_ms=106612 acquisition_us=269312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=210 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=211 ping=1 trigger_us=107112185 gap_us=284716 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=211 ping=2 trigger_us=107166469 gap_us=54284 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=211 ping=3 trigger_us=107220469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=211 ping=4 trigger_us=107274469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=211 ping=5 trigger_us=107328469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=211 start_ms=107112 acquisition_us=270295 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=211 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=212 ping=1 trigger_us=107612168 gap_us=283699 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=212 ping=2 trigger_us=107666469 gap_us=54301 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=212 ping=3 trigger_us=107720469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=212 ping=4 trigger_us=107774469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=212 ping=5 trigger_us=107828469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=212 start_ms=107612 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=212 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=213 ping=1 trigger_us=108112162 gap_us=283693 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=213 ping=2 trigger_us=108166469 gap_us=54307 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=213 ping=3 trigger_us=108220469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=213 ping=4 trigger_us=108274469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=213 ping=5 trigger_us=108328469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=213 start_ms=108112 acquisition_us=270318 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=213 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=214 ping=1 trigger_us=108612145 gap_us=283676 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=214 ping=2 trigger_us=108666469 gap_us=54324 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=214 ping=3 trigger_us=108720469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=214 ping=4 trigger_us=108774469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=214 ping=5 trigger_us=108828469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=214 start_ms=108612 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=214 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=215 ping=1 trigger_us=109112169 gap_us=283700 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=215 ping=2 trigger_us=109166469 gap_us=54300 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=215 ping=3 trigger_us=109220469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=215 ping=4 trigger_us=109274469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=215 ping=5 trigger_us=109328469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=215 start_ms=109112 acquisition_us=270311 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=215 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+PING cycle=216 ping=1 trigger_us=109612168 gap_us=283699 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=216 ping=2 trigger_us=109666469 gap_us=54301 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=216 ping=3 trigger_us=109720469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=216 ping=4 trigger_us=109774469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=216 ping=5 trigger_us=109828469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=216 start_ms=109612 acquisition_us=270303 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=216 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+Telemetry Published
+PING cycle=217 ping=1 trigger_us=110112170 gap_us=283701 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=217 ping=2 trigger_us=110166469 gap_us=54299 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=217 ping=3 trigger_us=110221469 gap_us=55000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=217 ping=4 trigger_us=110275471 gap_us=54002 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=217 ping=5 trigger_us=110329471 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=217 start_ms=110112 acquisition_us=271310 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=217 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=218 ping=1 trigger_us=110612138 gap_us=282667 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=218 ping=2 trigger_us=110666469 gap_us=54331 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=218 ping=3 trigger_us=110720469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=218 ping=4 trigger_us=110774469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=218 ping=5 trigger_us=110828469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=218 start_ms=110612 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=218 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=219 ping=1 trigger_us=111112219 gap_us=283750 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=219 ping=2 trigger_us=111166469 gap_us=54250 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=219 ping=3 trigger_us=111220469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=219 ping=4 trigger_us=111274469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=219 ping=5 trigger_us=111328469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=219 start_ms=111112 acquisition_us=270261 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=219 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=220 ping=1 trigger_us=111612190 gap_us=283721 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=220 ping=2 trigger_us=111666469 gap_us=54279 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=220 ping=3 trigger_us=111720469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=220 ping=4 trigger_us=111774469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=220 ping=5 trigger_us=111828469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=220 start_ms=111612 acquisition_us=270280 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=220 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=221 ping=1 trigger_us=112112145 gap_us=283676 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=221 ping=2 trigger_us=112166468 gap_us=54323 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=221 ping=3 trigger_us=112220469 gap_us=54001 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=221 ping=4 trigger_us=112274469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=221 ping=5 trigger_us=112328469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=221 start_ms=112112 acquisition_us=270335 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=221 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=222 ping=1 trigger_us=112612145 gap_us=283676 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=222 ping=2 trigger_us=112666469 gap_us=54324 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=222 ping=3 trigger_us=112720469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=222 ping=4 trigger_us=112774469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=222 ping=5 trigger_us=112828469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=222 start_ms=112612 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=222 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=223 ping=1 trigger_us=113112195 gap_us=283726 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=223 ping=2 trigger_us=113166469 gap_us=54274 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=223 ping=3 trigger_us=113220469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=223 ping=4 trigger_us=113274469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=223 ping=5 trigger_us=113328469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=223 start_ms=113112 acquisition_us=270285 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=223 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+PING cycle=224 ping=1 trigger_us=113612111 gap_us=283642 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=224 ping=2 trigger_us=113666469 gap_us=54358 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=224 ping=3 trigger_us=113720469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=224 ping=4 trigger_us=113774469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=224 ping=5 trigger_us=113828469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=224 start_ms=113612 acquisition_us=270360 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=224 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=225 ping=1 trigger_us=114112233 gap_us=283764 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=225 ping=2 trigger_us=114166469 gap_us=54236 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=225 ping=3 trigger_us=114220470 gap_us=54001 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=225 ping=4 trigger_us=114274469 gap_us=53999 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=225 ping=5 trigger_us=114328469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+CYCLE id=225 start_ms=114112 acquisition_us=270259 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=225 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+PING cycle=226 ping=1 trigger_us=114612123 gap_us=283654 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=226 ping=2 trigger_us=114666469 gap_us=54346 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=226 ping=3 trigger_us=114720469 gap_us=54000 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=226 ping=4 trigger_us=114774469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=226 ping=5 trigger_us=114828472 gap_us=54003 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=226 start_ms=114612 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=226 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=227 ping=1 trigger_us=115112214 gap_us=283742 echo_us=11869 cm=203.55 result=ACCEPTED
+PING cycle=227 ping=2 trigger_us=115166469 gap_us=54255 echo_us=11890 cm=203.91 result=ACCEPTED
+PING cycle=227 ping=3 trigger_us=115220469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=227 ping=4 trigger_us=115274469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=227 ping=5 trigger_us=115328469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=227 start_ms=115112 acquisition_us=270266 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.93
+LEVEL cycle=227 raw_cm=23.07 reported_cm=23.07 clamped=0
+Water Level: 23.07 cm, Status: Warning
+PING cycle=228 ping=1 trigger_us=115612179 gap_us=283710 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=228 ping=2 trigger_us=115666469 gap_us=54290 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=228 ping=3 trigger_us=115720469 gap_us=54000 echo_us=11891 cm=203.93 result=ACCEPTED
+PING cycle=228 ping=4 trigger_us=115774469 gap_us=54000 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=228 ping=5 trigger_us=115828469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+CYCLE id=228 start_ms=115612 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.95
+LEVEL cycle=228 raw_cm=23.05 reported_cm=23.05 clamped=0
+Water Level: 23.05 cm, Status: Warning
+Telemetry Published
+PING cycle=229 ping=1 trigger_us=116112204 gap_us=283735 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=229 ping=2 trigger_us=116166471 gap_us=54267 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=229 ping=3 trigger_us=116220469 gap_us=53998 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=229 ping=4 trigger_us=116274469 gap_us=54000 echo_us=11892 cm=203.95 result=ACCEPTED
+PING cycle=229 ping=5 trigger_us=116328469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+CYCLE id=229 start_ms=116112 acquisition_us=270276 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.96
+LEVEL cycle=229 raw_cm=23.04 reported_cm=23.04 clamped=0
+Water Level: 23.04 cm, Status: Warning
+PING cycle=230 ping=1 trigger_us=116612179 gap_us=283710 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=230 ping=2 trigger_us=116666469 gap_us=54290 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=230 ping=3 trigger_us=116720469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=230 ping=4 trigger_us=116774469 gap_us=54000 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=230 ping=5 trigger_us=116828469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=230 start_ms=116612 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=230 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+Telemetry Published
+PING cycle=231 ping=1 trigger_us=117112152 gap_us=283683 echo_us=11894 cm=203.98 result=ACCEPTED
+PING cycle=231 ping=2 trigger_us=117166469 gap_us=54317 echo_us=11893 cm=203.96 result=ACCEPTED
+PING cycle=231 ping=3 trigger_us=117220469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=231 ping=4 trigger_us=117274469 gap_us=54000 echo_us=11872 cm=203.60 result=ACCEPTED
+PING cycle=231 ping=5 trigger_us=117328469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=231 start_ms=117112 acquisition_us=270328 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=203.98
+LEVEL cycle=231 raw_cm=23.02 reported_cm=23.02 clamped=0
+Water Level: 23.02 cm, Status: Warning
+PING cycle=232 ping=1 trigger_us=117612199 gap_us=283730 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=232 ping=2 trigger_us=117666469 gap_us=54270 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=232 ping=3 trigger_us=117720469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=232 ping=4 trigger_us=117774469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=232 ping=5 trigger_us=117828469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=232 start_ms=117612 acquisition_us=270272 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=232 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=233 ping=1 trigger_us=118112224 gap_us=283755 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=233 ping=2 trigger_us=118166469 gap_us=54245 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=233 ping=3 trigger_us=118220469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=233 ping=4 trigger_us=118274469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=233 ping=5 trigger_us=118328469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+CYCLE id=233 start_ms=118112 acquisition_us=270267 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=233 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=234 ping=1 trigger_us=118612159 gap_us=283690 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=234 ping=2 trigger_us=118666469 gap_us=54310 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=234 ping=3 trigger_us=118720469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=234 ping=4 trigger_us=118774469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=234 ping=5 trigger_us=118828469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+CYCLE id=234 start_ms=118612 acquisition_us=270312 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=234 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=235 ping=1 trigger_us=119112193 gap_us=283724 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=235 ping=2 trigger_us=119166469 gap_us=54276 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=235 ping=3 trigger_us=119220469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=235 ping=4 trigger_us=119274469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=235 ping=5 trigger_us=119328469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+CYCLE id=235 start_ms=119112 acquisition_us=270287 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=235 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=236 ping=1 trigger_us=119612123 gap_us=283654 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=236 ping=2 trigger_us=119666469 gap_us=54346 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=236 ping=3 trigger_us=119720469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=236 ping=4 trigger_us=119774469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=236 ping=5 trigger_us=119828469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=236 start_ms=119612 acquisition_us=270348 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=236 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=237 ping=1 trigger_us=120112211 gap_us=283742 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=237 ping=2 trigger_us=120166469 gap_us=54258 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=237 ping=3 trigger_us=120220469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=237 ping=4 trigger_us=120274469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=237 ping=5 trigger_us=120328469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+CYCLE id=237 start_ms=120112 acquisition_us=270269 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=237 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=238 ping=1 trigger_us=120612145 gap_us=283676 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=238 ping=2 trigger_us=120666469 gap_us=54324 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=238 ping=3 trigger_us=120720469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=238 ping=4 trigger_us=120774470 gap_us=54001 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=238 ping=5 trigger_us=120828469 gap_us=53999 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=238 start_ms=120612 acquisition_us=270327 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=238 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=239 ping=1 trigger_us=121112216 gap_us=283747 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=239 ping=2 trigger_us=121166469 gap_us=54253 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=239 ping=3 trigger_us=121220469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=239 ping=4 trigger_us=121274469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=239 ping=5 trigger_us=121328469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=239 start_ms=121112 acquisition_us=270276 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=239 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=240 ping=1 trigger_us=121612138 gap_us=283669 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=240 ping=2 trigger_us=121666469 gap_us=54331 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=240 ping=3 trigger_us=121720469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=240 ping=4 trigger_us=121774469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=240 ping=5 trigger_us=121828469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=240 start_ms=121612 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=240 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+Telemetry Published
+PING cycle=241 ping=1 trigger_us=122112217 gap_us=283748 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=241 ping=2 trigger_us=122166469 gap_us=54252 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=241 ping=3 trigger_us=122220469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=241 ping=4 trigger_us=122274469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=241 ping=5 trigger_us=122328469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=241 start_ms=122112 acquisition_us=270263 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.03
+LEVEL cycle=241 raw_cm=22.97 reported_cm=22.97 clamped=0
+Water Level: 22.97 cm, Status: Warning
+PING cycle=242 ping=1 trigger_us=122612114 gap_us=283645 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=242 ping=2 trigger_us=122666469 gap_us=54355 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=242 ping=3 trigger_us=122720469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=242 ping=4 trigger_us=122774469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=242 ping=5 trigger_us=122828469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=242 start_ms=122612 acquisition_us=270357 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=242 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+Telemetry Published
+PING cycle=243 ping=1 trigger_us=123145878 gap_us=317409 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=243 ping=2 trigger_us=123199469 gap_us=53591 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=243 ping=3 trigger_us=123253469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=243 ping=4 trigger_us=123307469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=243 ping=5 trigger_us=123361469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=243 start_ms=123145 acquisition_us=269602 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.07
+LEVEL cycle=243 raw_cm=22.93 reported_cm=22.93 clamped=0
+Water Level: 22.93 cm, Status: Warning
+PING cycle=244 ping=1 trigger_us=123645170 gap_us=283701 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=244 ping=2 trigger_us=123699469 gap_us=54299 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=244 ping=3 trigger_us=123753469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=244 ping=4 trigger_us=123807469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=244 ping=5 trigger_us=123861469 gap_us=54000 echo_us=11901 cm=204.10 result=ACCEPTED
+CYCLE id=244 start_ms=123645 acquisition_us=270301 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.08
+LEVEL cycle=244 raw_cm=22.92 reported_cm=22.92 clamped=0
+Water Level: 22.92 cm, Status: Warning
+Telemetry Published
+PING cycle=245 ping=1 trigger_us=124145173 gap_us=283704 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=245 ping=2 trigger_us=124199469 gap_us=54296 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=245 ping=3 trigger_us=124253469 gap_us=54000 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=245 ping=4 trigger_us=124307469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=245 ping=5 trigger_us=124361469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+CYCLE id=245 start_ms=124145 acquisition_us=270307 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.07
+LEVEL cycle=245 raw_cm=22.93 reported_cm=22.93 clamped=0
+Water Level: 22.93 cm, Status: Warning
+PING cycle=246 ping=1 trigger_us=124645116 gap_us=283647 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=246 ping=2 trigger_us=124699469 gap_us=54353 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=246 ping=3 trigger_us=124753469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=246 ping=4 trigger_us=124807469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=246 ping=5 trigger_us=124861469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+CYCLE id=246 start_ms=124645 acquisition_us=270355 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=246 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+Telemetry Published
+PING cycle=247 ping=1 trigger_us=125145182 gap_us=283713 echo_us=11900 cm=204.08 result=ACCEPTED
+PING cycle=247 ping=2 trigger_us=125199469 gap_us=54287 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=247 ping=3 trigger_us=125253469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=247 ping=4 trigger_us=125307469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=247 ping=5 trigger_us=125361469 gap_us=54000 echo_us=11899 cm=204.07 result=ACCEPTED
+CYCLE id=247 start_ms=125145 acquisition_us=270298 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=247 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=248 ping=1 trigger_us=125645179 gap_us=283710 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=248 ping=2 trigger_us=125699469 gap_us=54290 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=248 ping=3 trigger_us=125753469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=248 ping=4 trigger_us=125807469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=248 ping=5 trigger_us=125861469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=248 start_ms=125645 acquisition_us=270292 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=248 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+Telemetry Published
+PING cycle=249 ping=1 trigger_us=126145137 gap_us=283668 echo_us=11899 cm=204.07 result=ACCEPTED
+PING cycle=249 ping=2 trigger_us=126199469 gap_us=54332 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=249 ping=3 trigger_us=126253469 gap_us=54000 echo_us=11897 cm=204.03 result=ACCEPTED
+PING cycle=249 ping=4 trigger_us=126307469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=249 ping=5 trigger_us=126361469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+CYCLE id=249 start_ms=126145 acquisition_us=270343 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.05
+LEVEL cycle=249 raw_cm=22.95 reported_cm=22.95 clamped=0
+Water Level: 22.95 cm, Status: Warning
+PING cycle=250 ping=1 trigger_us=126645138 gap_us=283669 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=250 ping=2 trigger_us=126699469 gap_us=54331 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=250 ping=3 trigger_us=126753469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=250 ping=4 trigger_us=126807469 gap_us=54000 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=250 ping=5 trigger_us=126861469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=250 start_ms=126645 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=250 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+Telemetry Published
+PING cycle=251 ping=1 trigger_us=127145173 gap_us=283704 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=251 ping=2 trigger_us=127199469 gap_us=54296 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=251 ping=3 trigger_us=127253469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=251 ping=4 trigger_us=127307469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=251 ping=5 trigger_us=127361469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=251 start_ms=127145 acquisition_us=270307 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=251 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning
+PING cycle=252 ping=1 trigger_us=127645138 gap_us=283669 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=252 ping=2 trigger_us=127699469 gap_us=54331 echo_us=11898 cm=204.05 result=ACCEPTED
+PING cycle=252 ping=3 trigger_us=127753469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=252 ping=4 trigger_us=127807469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=252 ping=5 trigger_us=127861469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+CYCLE id=252 start_ms=127645 acquisition_us=270333 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.00
+LEVEL cycle=252 raw_cm=23.00 reported_cm=23.00 clamped=0
+Water Level: 23.00 cm, Status: Warning
+Telemetry Published
+PING cycle=253 ping=1 trigger_us=128145140 gap_us=283671 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=253 ping=2 trigger_us=128199469 gap_us=54329 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=253 ping=3 trigger_us=128253469 gap_us=54000 echo_us=11896 cm=204.02 result=ACCEPTED
+PING cycle=253 ping=4 trigger_us=128307469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+PING cycle=253 ping=5 trigger_us=128361469 gap_us=54000 echo_us=11895 cm=204.00 result=ACCEPTED
+CYCLE id=253 start_ms=128145 acquisition_us=270340 attempted=5 accepted=5 timeout=0 below_min=0 above_max=0 median_cm=204.02
+LEVEL cycle=253 raw_cm=22.98 reported_cm=22.98 clamped=0
+Water Level: 22.98 cm, Status: Warning

@@ -1,0 +1,45 @@
+%%{init: {"theme": "base", "themeVariables": {"fontSize": "18px", "fontFamily": "Arial"}, "flowchart": {"nodeSpacing": 25, "rankSpacing": 25, "wrappingWidth": 300, "curve": "linear"}}}%%
+
+flowchart TB
+    A([Start])
+    B["Initialize serial, sensor,<br/>OLED and telemetry"]
+    C["Read millis() timestamp<br/>Service telemetry"]
+
+    A --> B
+    B --> C
+
+    D{"Sensor<br/>500 ms elapsed?"}
+    E{"Display<br/>250 ms elapsed?"}
+    F{"Telemetry<br/>1000 ms elapsed?"}
+
+    G["Update timestamp<br/>Acquire and filter<br/>Calculate level and state"]
+    H["Update timestamp<br/>Display level and state<br/>or sensor error"]
+    I["Update timestamp<br/>Publish V0 and V1<br/>if connected"]
+
+    J([Repeat loop])
+
+    C --> D
+
+    D -- No --> E
+    D -- Yes --> G
+    G --> E
+
+    E -- No --> F
+    E -- Yes --> H
+    H --> F
+
+    F -- No --> J
+    F -- Yes --> I
+    I --> J
+
+    J --> C
+
+    classDef initialization fill:#f1f5f9,stroke:#64748b,color:#1e293b
+    classDef sensor fill:#eff6ff,stroke:#2563eb,color:#1e293b
+    classDef display fill:#f0fdfa,stroke:#0d9488,color:#1e293b
+    classDef telemetry fill:#fffbeb,stroke:#d97706,color:#1e293b
+
+    class A,B,C,J initialization
+    class D,G sensor
+    class E,H display
+    class F,I telemetry

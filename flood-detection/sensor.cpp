@@ -1,141 +1,240 @@
 /**
  * @file sensor.cpp
- * @brief Reads the ultrasonic sensor and calculates water level.
+ * @brief Ultrasonic acquisition with buffered, per-ping diagnostics.
  *
- * Pins and sensor settings are in config.h.
+ * Records are captured during acquisition and printed after all pings.
+ * Range checks, filtering, and water-level return values are unchanged.
+ * Call from one task only; Serial must be initialized before begin().
  */
 
- #include "sensor.h"
- #include "config.h"
+#include "sensor.h"
+#include "config.h"
+#include <Arduino.h>
+#include <algorithm>
+#include <cstdint>
 
- #include <Arduino.h> // pinMode(), digitalWrite(), pulseIn(), delay()
- #include <algorithm> // std::sort() for median filtering
+namespace sensor {
+namespace {
 
- 
- namespace sensor {
+// Diagnostic switch; false suppresses this module's serial output.
+constexpr bool LOG_SENSOR_DIAGNOSTICS = true;
 
-/**
- * @brief Sets the trigger pin to output and the echo pin to input.
- *
- * Starts the trigger LOW.
- */
-void begin() {
-    pinMode(PIN_TRIG, OUTPUT);                          // Set trigger pin as output
-    pinMode(PIN_ECHO, INPUT);                           // Set echo pin as input
+// Existing acquisition settings, named here without changing their values.
+constexpr uint32_t ECHO_TIMEOUT_US = 30000;
+constexpr uint32_t INTER_PING_DELAY_MS = 30;
+constexpr float SOUND_SPEED_CM_PER_US = 0.0343f;
 
-    digitalWrite(PIN_TRIG, LOW);                        // Start with trigger LOW
+static_assert(SENSOR_MEDIAN_SAMPLES > 0,
+              "SENSOR_MEDIAN_SAMPLES must be positive");
+
+enum class PingResult : uint8_t {
+    ACCEPTED,
+    TIMEOUT,
+    BELOW_MIN,
+    ABOVE_MAX
+};
+
+struct PingRecord {
+    uint32_t triggerUs = 0;
+    uint32_t gapUs = 0;
+    uint32_t echoUs = 0;
+    float distanceCm = -1.0f;
+    PingResult result = PingResult::TIMEOUT;
+    bool hasPreviousTrigger = false;
+};
+
+uint32_t cycleId = 0;
+uint32_t lastTriggerUs = 0;
+bool havePreviousTrigger = false;
+
+const char* resultName(PingResult result) {
+    switch (result) {
+        case PingResult::ACCEPTED:  return "ACCEPTED";
+        case PingResult::TIMEOUT:   return "TIMEOUT";
+        case PingResult::BELOW_MIN: return "BELOW_MIN";
+        case PingResult::ABOVE_MAX: return "ABOVE_MAX";
+    }
+    return "UNKNOWN";
 }
 
-/**
- * @brief Measures distance with one ultrasonic ping.
- * @return Distance in cm, or -1.0f on timeout or an out-of-range reading.
- */ 
-static float singlePingCm() {
-
-    // Generate the ultrasonic sensor's trigger pulse.
-    //
-    // Starting LOW for 2 us should give clean pulse edge.
-    // The trigger input is then held HIGH for 10 us before returning LOW.
-    digitalWrite(PIN_TRIG, LOW);                                            // Ensure trigger starts LOW
+/** @brief Measure one ping without printing during acquisition. */
+float singlePingCm(PingRecord& record) {
+    digitalWrite(PIN_TRIG, LOW);
     delayMicroseconds(2);
 
-    digitalWrite(PIN_TRIG, HIGH);                                           // Send 10 us HIGH pulse
+    // Software timestamp immediately before requesting the rising edge.
+    const uint32_t triggerUs = static_cast<uint32_t>(micros());
+    digitalWrite(PIN_TRIG, HIGH);
     delayMicroseconds(10);
-
     digitalWrite(PIN_TRIG, LOW);
 
-    // Measure how long the ECHO signal remains HIGH.
-    //
-    // pulseIn() returns the pulse duration in microseconds.
-    // A 30 ms timeout prevents the program from waiting indefinitely if no echo is received.
-    // The timeout also aligns with a distance beyond the intended operating range of the sensor.
-    uint32_t duration = pulseIn(PIN_ECHO, HIGH, 30000); // Measure the duration of the echo pulse with a 30 ms timeout
+    const uint32_t duration = static_cast<uint32_t>(
+        pulseIn(PIN_ECHO, HIGH, ECHO_TIMEOUT_US));
 
-    // pulseIn() returns zero when the timeout expires without detecting a complete echo pulse.
-    if (duration == 0) {                                                    // Timeout occurred, no echo received
-        return -1.0f;                                                       // Indicate an invalid measurement due to timeout
+    // Save diagnostics AFTER pulseIn(), not between trigger and capture.
+    record.triggerUs = triggerUs;
+    record.hasPreviousTrigger = havePreviousTrigger;
+    record.gapUs = havePreviousTrigger ? triggerUs - lastTriggerUs : 0;
+    record.echoUs = duration;
+    lastTriggerUs = triggerUs;
+    havePreviousTrigger = true;
+
+    if (duration == 0) {
+        record.distanceCm = -1.0f;  // Logged as NA, not zero distance.
+        record.result = PingResult::TIMEOUT;
+        return -1.0f;
     }
 
-    // Convert round-trip time to one-way distance.
-    //
-    // ~343 m/s --> 0.0343 cm/us 
-    // Divide by 2 to account for the round-trip travel of the ultrasonic pulse.
-    float cm = duration * 0.0343f / 2.0f;               // Convert round-trip time to one-way distance in cm
+    // Preserve the raw converted distance, even when it is rejected.
+    const float cm = duration * SOUND_SPEED_CM_PER_US / 2.0f;
+    record.distanceCm = cm;
 
-    // Measurements inside the sensor blind zone or beyond its configured max range are not considered valid, and are rejected.
-    if (cm < SENSOR_BLIND_ZONE_CM || cm > SENSOR_MAX_RANGE_CM) {            // Reject measurements outside the valid sensor range
-        return -1.0f;                                                       // Indicate an invalid measurement due to out-of-range
+    if (cm < SENSOR_BLIND_ZONE_CM) {
+        record.result = PingResult::BELOW_MIN;
+        return -1.0f;
+    }
+    if (cm > SENSOR_MAX_RANGE_CM) {
+        record.result = PingResult::ABOVE_MAX;
+        return -1.0f;
     }
 
+    record.result = PingResult::ACCEPTED;
     return cm;
 }
 
-/**
- * @brief Reads multiple pings and filters outliers using the median.
- *
- * Discards invalid readings. Uses the upper middle value for an even sample count.
- *
- * @return Distance in cm, or -1.0f if no valid readings are collected.
- */
+/** @brief Print the completed batch in its original acquisition order. */
+void logCycle(uint32_t id, uint32_t startMs, uint32_t acquisitionUs,
+              const PingRecord* records, int accepted, float medianCm) {
+    int timeouts = 0;
+    int belowMin = 0;
+    int aboveMax = 0;
 
-float readDistanceCm() {
-
-    // Storage for one complete measurement set.
-    float samples[SENSOR_MEDIAN_SAMPLES];                                   // Array to store individual distance measurements for median calculation
-
-    // Number of valid entries currently stored in samples[].
-    int valid = 0;                                                          // initialize count of valid measurements to zero
-
-    // Collect the configured number of measurements.
-    for (int i = 0; i < SENSOR_MEDIAN_SAMPLES; ++i) {                       // Iterate to collect the configured number of measurements
-
-        float d = singlePingCm();
-
-        // Only successful measurements are used in the median.
-        if (d > 0) {                                                        // Only consider valid measurements
-            samples[valid++] = d;                                           // Store valid measurement
-            Serial.println(d);                                              // Print each valid distance measurement to serial output.
+    for (int i = 0; i < SENSOR_MEDIAN_SAMPLES; ++i) {
+        const PingRecord& r = records[i];
+        switch (r.result) {
+            case PingResult::TIMEOUT:   ++timeouts; break;
+            case PingResult::BELOW_MIN: ++belowMin; break;
+            case PingResult::ABOVE_MAX: ++aboveMax; break;
+            case PingResult::ACCEPTED:  break;
         }
 
-        delay(30);                                                          // Short delay to allow ultrasonic reflections to dissipate before next measurement  
+        Serial.printf("PING cycle=%lu ping=%d trigger_us=%lu gap_us=",
+                      static_cast<unsigned long>(id), i + 1,
+                      static_cast<unsigned long>(r.triggerUs));
+        if (r.hasPreviousTrigger) {
+            Serial.printf("%lu", static_cast<unsigned long>(r.gapUs));
+        } else {
+            Serial.print("NA");
+        }
+
+        Serial.printf(" echo_us=%lu cm=",
+                      static_cast<unsigned long>(r.echoUs));
+        if (r.result == PingResult::TIMEOUT) {
+            Serial.print("NA");
+        } else {
+            Serial.printf("%.2f", r.distanceCm);
+        }
+        Serial.printf(" result=%s\n", resultName(r.result));
     }
 
-    // No valid measurements obtained
-    if (valid == 0) {                                                       // No valid measurements obtained
-        return -1.0f;                                                       // Indicate failure to obtain any valid readings
+    Serial.printf(
+        "CYCLE id=%lu start_ms=%lu acquisition_us=%lu "
+        "attempted=%d accepted=%d timeout=%d below_min=%d "
+        "above_max=%d median_cm=",
+        static_cast<unsigned long>(id),
+        static_cast<unsigned long>(startMs),
+        static_cast<unsigned long>(acquisitionUs),
+        SENSOR_MEDIAN_SAMPLES, accepted, timeouts, belowMin, aboveMax);
+
+    if (accepted > 0) {
+        Serial.printf("%.2f\n", medianCm);
+    } else {
+        Serial.println("NA");
     }
-
-    // Sorting readings so center element represents the median value.
-    std::sort(samples, samples + valid);                                    // Sort the valid measurements to find the median value
-
-    // Print the median value for debugging.
-    Serial.print("Median Value: ");
-    Serial.println(samples[valid / 2]);
-
-    return samples[valid /2];                                               // Return the median value as the representative distance measurement
 }
 
-/**
- * @brief Calculates water level as mounting height minus measured distance.
- *
- * Clamps levels below zero to zero.
- *
- * @return Water level in cm, or -1.0f if the distance reading fails.
- */
+}  // namespace
 
-float readWaterLevelCm() {                                                  
+void begin() {
+    pinMode(PIN_TRIG, OUTPUT);
+    pinMode(PIN_ECHO, INPUT);
+    digitalWrite(PIN_TRIG, LOW);
 
-    float d = readDistanceCm();                                             // Read the distance from the sensor
+    cycleId = 0;
+    lastTriggerUs = 0;
+    havePreviousTrigger = false;
 
-    // Preserve measurement failure indicator.
+    if (LOG_SENSOR_DIAGNOSTICS) {
+        Serial.printf(
+            "SENSOR_CONFIG mount_cm=%.2f min_cm=%.2f max_cm=%.2f "
+            "samples=%d target_cycle_ms=%lu timeout_us=%lu "
+            "inter_ping_delay_ms=%lu sound_cm_per_us=%.4f\n",
+            MOUNT_HEIGHT_CM, SENSOR_BLIND_ZONE_CM, SENSOR_MAX_RANGE_CM,
+            SENSOR_MEDIAN_SAMPLES,
+            static_cast<unsigned long>(SENSOR_READ_INTERVAL_MS),
+            static_cast<unsigned long>(ECHO_TIMEOUT_US),
+            static_cast<unsigned long>(INTER_PING_DELAY_MS),
+            SOUND_SPEED_CM_PER_US);
+    }
+}
+
+float readDistanceCm() {
+    const uint32_t id = ++cycleId;
+    PingRecord records[SENSOR_MEDIAN_SAMPLES];
+    float samples[SENSOR_MEDIAN_SAMPLES];
+    int valid = 0;
+
+    const uint32_t startMs = static_cast<uint32_t>(millis());
+    const uint32_t startUs = static_cast<uint32_t>(micros());
+
+    for (int i = 0; i < SENSOR_MEDIAN_SAMPLES; ++i) {
+        const float d = singlePingCm(records[i]);
+        if (d > 0) {
+            samples[valid++] = d;
+        }
+        // Preserve the original delay, including after the final ping.
+        delay(INTER_PING_DELAY_MS);
+    }
+
+    // Includes acquisition and all five delays; excludes sorting/logging.
+    const uint32_t acquisitionUs =
+        static_cast<uint32_t>(micros()) - startUs;
+
+    float medianCm = -1.0f;
+    if (valid > 0) {
+        std::sort(samples, samples + valid);
+        // Preserve the existing upper-middle choice for even counts.
+        medianCm = samples[valid / 2];
+    }
+
+    // Do not return early on failure: failed batches also need logs.
+    if (LOG_SENSOR_DIAGNOSTICS) {
+        logCycle(id, startMs, acquisitionUs, records, valid, medianCm);
+    }
+    return medianCm;
+}
+
+float readWaterLevelCm() {
+    const float d = readDistanceCm();
     if (d < 0) {
-        return -1.0f;                                                       // Propagate failure if distance reading fails
+        if (LOG_SENSOR_DIAGNOSTICS) {
+            Serial.printf(
+                "LEVEL cycle=%lu raw_cm=NA reported_cm=-1.00 clamped=NA\n",
+                static_cast<unsigned long>(cycleId));
+        }
+        return -1.0f;
     }
 
-    float level = MOUNT_HEIGHT_CM - d;                                      // Calculate water level based on mounting height and measured distance
+    const float rawLevelCm = MOUNT_HEIGHT_CM - d;
+    const float levelCm = rawLevelCm < 0 ? 0.0f : rawLevelCm;
 
-    // Clamp negative water levels to zero.
-    return level < 0 ? 0.0f : level;                                        // Clamp negative water levels to zero and return the result    
+    if (LOG_SENSOR_DIAGNOSTICS) {
+        Serial.printf(
+            "LEVEL cycle=%lu raw_cm=%.2f reported_cm=%.2f clamped=%d\n",
+            static_cast<unsigned long>(cycleId), rawLevelCm, levelCm,
+            rawLevelCm < 0 ? 1 : 0);
+    }
+    return levelCm;
 }
 
- } // namespace sensor
+}  // namespace sensor

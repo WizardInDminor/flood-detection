@@ -213,3 +213,80 @@ Potential firmware improvements include:
 * Additional diagnostic information
 
 These features are not part of the current core implementation.
+
+# Control Flow
+
+```mermaid
+flowchart TB
+    A([Start]) --> B[Initialize serial, sensor, OLED and telemetry]
+    B --> C[Read millis timestamp and service telemetry]
+
+    subgraph LOOP["Scheduled Operations"]
+        direction LR
+
+        D{Sensor interval elapsed?}
+        E{Display interval elapsed?}
+        F{Telemetry interval elapsed?}
+
+        D -- No --> E
+        E -- No --> F
+
+        D -- Yes --> G["Update timestamp<br/>Acquire and filter measurements<br/>Calculate level and evaluate state"]
+        G --> E
+
+        E -- Yes --> H["Update timestamp<br/>Display level and warning state<br/>or sensor error"]
+        H --> F
+
+        F -- Yes --> I["Update timestamp<br/>Publish V0 and V1<br/>if Blynk connected"]
+    end
+
+    C --> D
+    F -- No --> J([Repeat loop])
+    I --> J
+    J --> C
+
+    classDef initialization fill:#f1f5f9,stroke:#64748b,color:#1e293b
+    classDef sensor fill:#eff6ff,stroke:#2563eb,color:#1e293b
+    classDef display fill:#f0fdfa,stroke:#0d9488,color:#1e293b
+    classDef telemetry fill:#fffbeb,stroke:#d97706,color:#1e293b
+
+    class A,B,C,J initialization
+    class D,G sensor
+    class E,H display
+    class F,I telemetry
+
+    style LOOP fill:transparent,stroke:#94a3b8,stroke-dasharray:5 5
+```    
+
+## Horizontal View
+
+```mermaid
+    flowchart LR
+    A([Start]) --> B["Initialize<br/>modules"]
+    B --> C["Read millis()<br/>Service telemetry"]
+
+    C --> D{"Sensor<br/>500 ms<br/>elapsed?"}
+    D -- Yes --> G["Update timestamp<br/>Acquire and filter<br/>Calculate level<br/>Evaluate state"]
+    D -- No --> E
+    G --> E
+
+    E{"Display<br/>250 ms<br/>elapsed?"}
+    E -- Yes --> H["Update timestamp<br/>Update OLED"]
+    E -- No --> F
+    H --> F
+
+    F{"Telemetry<br/>1000 ms<br/>elapsed?"}
+    F -- Yes --> I["Update timestamp<br/>Publish V0 and V1<br/>if connected"]
+    F -- No --> C
+    I --> C
+
+    classDef initialization fill:#f1f5f9,stroke:#64748b,color:#1e293b
+    classDef sensor fill:#eff6ff,stroke:#2563eb,color:#1e293b
+    classDef display fill:#f0fdfa,stroke:#0d9488,color:#1e293b
+    classDef telemetry fill:#fffbeb,stroke:#d97706,color:#1e293b
+
+    class A,B,C initialization
+    class D,G sensor
+    class E,H display
+    class F,I telemetry
+    ```

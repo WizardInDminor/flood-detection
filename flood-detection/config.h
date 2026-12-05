@@ -105,7 +105,7 @@ constexpr int PIN_LED_ERROR = 13;
  *
  * @note Prototype value. Replace with the measured mounting height.
  */
-constexpr float MOUNT_HEIGHT_CM = 200.0f;
+constexpr float MOUNT_HEIGHT_CM = 350.0f;
 
 /**
  * @brief Minimum accepted sensor distance, in cm.
@@ -137,19 +137,19 @@ constexpr float SENSOR_MAX_RANGE_CM = 450.0f;
  * @brief Water level at which the caution state begins, in cm.
  * @note Prototype threshold. Confirm for the final installation.
  */
-constexpr float LEVEL_CAUTION_CM = 60.0f;
+constexpr float LEVEL_CAUTION_CM = 7.62f;
 
 /**
  * @brief Water level at which the warning state begins, in cm.
  * @note Prototype threshold. Confirm for the final installation.
  */
-constexpr float LEVEL_WARNING_CM = 100.0f;
+constexpr float LEVEL_WARNING_CM = 15.24f;
 
 /**
  * @brief Water level at which the danger state begins, in cm.
  * @note Prototype threshold. Confirm for the final installation.
  */
-constexpr float LEVEL_DANGER_CM = 140.0f;
+constexpr float LEVEL_DANGER_CM = 30.48f;
 
 /**
  * @brief Planned rapid-rise detection threshold, in cm per minute.
@@ -174,13 +174,13 @@ constexpr float RAPID_RISE_CM_PER_MIN = 5.0f;
  */
 
 /** @brief Target interval between sensor readings, in milliseconds. */
-constexpr uint32_t SENSOR_READ_INTERVAL_MS = 2000;
+constexpr uint32_t SENSOR_READ_INTERVAL_MS = 500;
 
 /** @brief Target interval between display updates, in milliseconds. */
-constexpr uint32_t DISPLAY_UPDATE_INTERVAL_MS = 1000;
+constexpr uint32_t DISPLAY_UPDATE_INTERVAL_MS = 250;
 
 /** @brief Target interval between telemetry updates, in milliseconds. */
-constexpr uint32_t TELEMETRY_PUBLISH_INTERVAL_MS = 10000;
+constexpr uint32_t TELEMETRY_PUBLISH_INTERVAL_MS = 1000;
 
 /** @brief Number of ultrasonic pings collected per measurement cycle. */
 constexpr int SENSOR_MEDIAN_SAMPLES = 5;

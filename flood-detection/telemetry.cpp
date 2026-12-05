@@ -25,14 +25,22 @@ constexpr int VPIN_LEVEL = 0;                               // V0: water level (
  */
 constexpr int VPIN_STATE = 1;                               // V1: state string
 
+/**
+ * @brief Tracks the last alert state published to Blynk.
+ * Used to generate notifications only when the state changes.
+ */
+static alerts::State lastPublishedState = alerts::State::NORMAL;
 
 /**
  * @brief Initialize the telemetry system and connect to WiFi and Blynk
  * @note This function should be called in the setup() function of the Arduino sketch.
  */
 void begin() {
-    Blynk.config(BLYNK_AUTH_TOKEN);                         // Configure Blynk with the authentication token
-    Blynk.connectWiFi(WIFI_SSID, WIFI_PASSWORD);            // Connect to WiFi using the provided SSID and password
+
+    Blynk.config(BLYNK_AUTH_TOKEN);             // Configure Blynk without waiting for a connection.
+    WiFi.mode(WIFI_STA);                        // Initialize Wi-Fi in station mode.
+    WiFi.setAutoReconnect(true);                // Enable automatic reconnection after connection loss.
+    WiFi.begin(WIFI_SSID, WIFI_PASSWORD);       // Initiate Wi-Fi connection without waiting for completion.
 }
 
 
@@ -46,17 +54,57 @@ void run() {
     }
 }
 
+
 /**
  * @brief Publish the current water level and alert state to Blynk.
+ * Generates a Blynk event when the alert state changes.
  * @param levelCm The current water level in centimeters.
  * @param state The current alert state.
  */
 void publish(float levelCm, alerts::State state) {
-    if (!Blynk.connected()) return;                         // Do not attempt to publish if not connected to Blynk
-    Blynk.virtualWrite(VPIN_LEVEL, levelCm);                // Publish water level to Blynk
-    Blynk.virtualWrite(VPIN_STATE, alerts::name(state));    // Publish alert state to Blynk
-    Serial.printf("Telemetry Published\n");  // Print a message indicating that telemetry data has been published
+    // Do not publish if disconnected from Blynk.
+    if (!Blynk.connected()) return;
+
+    // Publish the current water level and alert state.
+    Blynk.virtualWrite(VPIN_LEVEL, levelCm);
+    Blynk.virtualWrite(VPIN_STATE, alerts::name(state));
+
+    // Generate an event only when the alert state changes.
+    if (state != lastPublishedState) {
+
+        switch (state) {
+            case alerts::State::CAUTION:
+                Blynk.logEvent("flood_caution");
+                break;
+
+            case alerts::State::WARNING:
+                Blynk.logEvent("flood_warning");
+                break;
+
+            case alerts::State::DANGER:
+                Blynk.logEvent("flood_danger");
+                break;
+
+            case alerts::State::SENSOR_FAULT:
+                Blynk.logEvent("sensor_fault");
+                break;
+
+            case alerts::State::NORMAL:
+                // No notification is required for Normal.
+                break;
+        }
+
+        Serial.printf("Alert state changed: %s -> %s\n",
+                      alerts::name(lastPublishedState),
+                      alerts::name(state));
+
+        // Store the state for comparison on the next publication.
+        lastPublishedState = state;
+    }
+
+    Serial.printf("Telemetry Published\n");
 }
+
 
 /**
  * @brief Check if the telemetry system is connected to Blynk.
