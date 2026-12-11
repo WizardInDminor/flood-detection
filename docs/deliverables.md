@@ -24,17 +24,17 @@ Fall 2026
 
 The final project poster provides a visual summary of the project objectives, system architecture, technical implementation, experimental results, and conclusions.
 
-[Open Final Poster (PDF)](deliverables/poster.pdf)
+[Open Final Poster (PDF)](deliverables/Poster.pdf)
 
 <object
-    data="../deliverables/poster.pdf"
+    data="../deliverables/Poster.pdf"
     type="application/pdf"
     width="100%"
     height="650"
     style="border: 1px solid #cccccc;">
     <p>
         PDF preview is unavailable in this browser.
-        <a href="../deliverables/poster.pdf">Open the final poster.</a>
+        <a href="../deliverables/Poster.pdf">Open the final poster.</a>
     </p>
 </object>
 
