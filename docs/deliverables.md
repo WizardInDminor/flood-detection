@@ -40,6 +40,26 @@ The final project poster provides a visual summary of the project objectives, sy
 
 ---
 
+## Final Presentation
+
+The final presentation summarizes the project motivation, system design, hardware and software implementation, experimental validation, engineering considerations, and principal findings.
+
+[Open Final Presentation (PDF)](deliverables/IoT-Based%20Flood%20Detection%20and%20Early%20Warning%20System.pdf)
+
+<object
+    data="../deliverables/IoT-Based%20Flood%20Detection%20and%20Early%20Warning%20System.pdf"
+    type="application/pdf"
+    width="100%"
+    height="600"
+    style="border: 1px solid #cccccc;">
+    <p>
+        PDF preview is unavailable in this browser.
+        <a href="../deliverables/IoT-Based%20Flood%20Detection%20and%20Early%20Warning%20System.pdf">Open the final presentation.</a>
+    </p>
+</object>
+
+---
+
 ## Final Technical Report
 
 The final technical report documents the design, implementation, experimental verification, and engineering evaluation of the Flood Detection System.
@@ -65,9 +85,7 @@ The report includes:
     style="border: 1px solid #cccccc;">
     <p>
         PDF preview is unavailable in this browser.
-        <a href="../deliverables/F2026_ENGT435_Flood_Detection.pdf">
-            Open the final technical report.
-        </a>
+        <a href="../deliverables/F2026_ENGT435_Flood_Detection.pdf">Open the final technical report.</a>
     </p>
 </object>
 
@@ -84,3 +102,5 @@ The following resources provide additional information about the project impleme
 * [Engineering Design Considerations](design-considerations.md)
 * [Project Management](project-management.md)
 * [Source Code Repository](https://github.com/WizardInDminor/flood-detection)
+
+Together, these resources document the design, implementation, and experimental evaluation of the Flood Detection System prototype.
