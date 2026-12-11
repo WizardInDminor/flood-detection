@@ -1,292 +1,112 @@
 # Firmware
 
-## Overview
+The application is written in C++ using the Arduino ESP32 framework. See [Architecture](architecture.md) for module responsibilities and the generated API Reference for source-level details.
 
-The Flood Detection System firmware is written in C++ using the Arduino framework for the ESP32.
+## Ultrasonic measurement
 
-The application is organized into separate modules for sensor measurements, alert evaluation, display output, telemetry, and configuration.
-
-The main Arduino sketch coordinates these modules and manages the timing of system operations.
-
-## System Initialization
-
-When the ESP32 starts, the `setup()` function initializes the primary system components.
-
-The initialization sequence includes:
-
-1. Starting serial communication at 115200 baud.
-2. Configuring the ultrasonic sensor GPIO pins.
-3. Initializing the OLED display.
-4. Initializing the Blynk telemetry connection.
-
-Once initialization is complete, the application enters the main execution loop.
-
-## Ultrasonic Measurement
-
-The ultrasonic sensor determines distance by measuring how long it takes an ultrasonic pulse to travel to an object and return.
-
-The ESP32 generates a short trigger pulse and then measures the duration of the sensor's echo signal.
-
-The firmware uses the following calculation:
+The sensor module drives Trigger low for 2 µs, then high for 10 µs. `pulseIn(PIN_ECHO, HIGH, 30000)` measures the returning pulse. Distance is computed using nominal sound velocity 0.0343 cm/µs (343 m/s):
 
 $$
-\text{Distance (cm)} =
-\frac{\text{Duration }(\mu s) \times 0.0343\ \text{cm}/\mu s}{2}
+d=\frac{t_{echo}\times0.0343}{2}
 $$
 
-The value `0.0343` represents the approximate speed of sound in centimeters per microsecond.
+The factor of two accounts for round-trip travel. A zero pulse duration indicates timeout. Converted distances below 25 cm or above 450 cm are rejected. These limits are inclusive at their boundaries.
 
-The result is divided by two because the ultrasonic pulse travels from the sensor to the water surface and then returns to the sensor.
+## Acquisition and filtering
 
-### Measurement Timeout
+Each cycle attempts five pings, with a programmed 30 ms delay after each attempt, including the last. Accepted samples are sorted; the selected value is `samples[valid / 2]` (upper-middle for an even count). For example, sorting 101, 100, 102, 145 and 101 cm yields 100, 101, 101, 102, 145 cm; the median is 101 cm.
 
-The firmware uses a 30 ms timeout when waiting for the echo pulse.
+One accepted ping is sufficient to produce a valid result, so filtering offers limited protection when most pings are rejected. If no samples are accepted, the module returns −1.0. Filtering reduces short-term variation but cannot correct systematic error.
 
-This prevents the application from waiting indefinitely when the sensor does not return a valid response.
+## Water-level calculation
 
-If the measurement times out, the function returns `-1.0f` to indicate failure.
+For a valid distance, the raw level is $h=H-d$ and the reported level is $L=\max(0,h)$, where $H$ is the configured height above the zero-water reference. For example, with a 350 cm configuration and a measured distance of 330 cm, the reported level is 20 cm. An invalid distance is propagated as −1 rather than clamped to zero.
 
-### Measurement Validation
+## Configuration and alert evaluation
 
-After calculating the distance, the firmware checks whether the result falls within the configured measurement range.
+| Parameter | Current repository value |
+| --- | ---: |
+| `MOUNT_HEIGHT_CM` | 350 cm (proposed installation) |
+| `SENSOR_BLIND_ZONE_CM` | 25 cm |
+| `SENSOR_MAX_RANGE_CM` | 450 cm |
+| `SENSOR_MEDIAN_SAMPLES` | 5 |
+| `SENSOR_READ_INTERVAL_MS` | 500 ms |
+| `DISPLAY_UPDATE_INTERVAL_MS` | 250 ms |
+| `TELEMETRY_PUBLISH_INTERVAL_MS` | 1,000 ms |
+| `RAPID_RISE_CM_PER_MIN` | 5 cm/min (reserved, not implemented) |
 
-Distances below the minimum accepted range or above the maximum accepted range are rejected.
+The alert module first tests for a negative level, then checks thresholds in descending order. The display independently applies the same thresholds and handles negative values with its dedicated error screen.
 
-This prevents clearly invalid measurements from being used in water-level calculations.
+| Enum | Valid level condition | V1 string | Event code |
+| --- | --- | --- | --- |
+| `NORMAL` | 0 ≤ L < 7.62 cm | Normal | None |
+| `CAUTION` | 7.62 ≤ L < 15.24 cm | Caution | `flood_caution` |
+| `WARNING` | 15.24 ≤ L < 30.48 cm | Warning | `flood_warning` |
+| `DANGER` | L ≥ 30.48 cm | Danger | `flood_danger` |
+| `SENSOR_FAULT` | Invalid acquisition (−1) | Sensor Fault | `sensor_fault` |
 
-## Median Filtering
+Events are evaluated at connected telemetry publication, not every measurement. There is no alert hysteresis or persistence criterion. See [Telemetry](telemetry.md).
 
-Ultrasonic measurements can vary due to environmental conditions, reflections, or inconsistent sensor readings.
+### Threshold selection
 
-To reduce the influence of individual outliers, the firmware collects multiple measurements and applies median filtering.
+The 3, 6 and 12 inch escalation thresholds were selected using roadway flooding exposure classifications in the [Portsmouth and Chesapeake Joint Land Use Study](https://www.hrtpo.org/DocumentCenter/View/4268/Supplemental-Information---Roadway-Flooding-PDF). [National Weather Service flood safety guidance](https://www.weather.gov/safety/flood-turn-around-dont-drown) also identifies hazards associated with shallow moving water. These are prototype escalation criteria, not certified safe-travel limits.
 
-The current configuration collects five measurements for each reading cycle.
+## Scheduling and timing
 
-The filtering process follows these steps:
+The main loop records `millis()`, services telemetry, then evaluates the sensor, display and publication intervals in that order. The same timestamp is used for the three checks in each pass. The sensor result and alert state are cached. No fixed main-loop delay is active; sensor acquisition, serial output, display operations and network servicing can affect actual execution periods.
 
-1. Collect the configured number of distance measurements.
-2. Discard measurements that fail validation.
-3. Store the remaining valid measurements.
-4. Sort the valid measurements from smallest to largest.
-5. Select the middle value.
+| Acquisition parameter | Value |
+| --- | ---: |
+| Trigger low preparation | 2 µs |
+| Trigger high | 10 µs |
+| Echo timeout | 30 ms |
+| Delay after each ping | 30 ms |
+| Pings | 5 |
 
-For example, consider the following five readings:
-
-| Sample | Distance |
-| ------ | -------: |
-| 1      |   101 cm |
-| 2      |   100 cm |
-| 3      |   102 cm |
-| 4      |   145 cm |
-| 5      |   101 cm |
-
-After sorting:
-
-`100, 101, 101, 102, 145`
-
-The selected median is 101 cm.
-
-The unusually high measurement of 145 cm does not significantly influence the result.
-
-If some samples are invalid, the median is calculated using the remaining valid samples.
-
-For an even number of valid samples, the current implementation selects the upper-middle value.
-
-If no valid measurements are collected, the sensor module reports a measurement failure.
-
-## Water-Level Calculation
-
-Once the distance measurement has been filtered, the firmware calculates the water level.
-
-The calculation uses the known mounting height of the sensor:
-
-$$
-\text{WaterLevel}_{cm} 
-=
-\text{MountHeight}_{cm} 
--
-\text{Distance}_{cm}
-$$
-
-For example, if the sensor is mounted 200 cm above the zero-water reference and measures a distance of 125 cm:
-
-$$
-\text{WaterLevel} = 200 - 125 = 75\text{ cm}
-$$
-
-The calculated water level is 75 cm.
-
-If the calculation produces a negative water level, the firmware limits the result to zero.
-
-If the distance measurement fails, the water-level function returns `-1.0f` instead of calculating a level.
-
-## Alert Evaluation
-
-The calculated water level is compared against configurable warning thresholds.
-
-The system uses four normal operating states and one sensor fault state.
-
-| Status       | Default Condition          |
-| ------------ | -------------------------- |
-| NORMAL       | Below 60 cm                |
-| CAUTION      | 60 cm to less than 100 cm  |
-| WARNING      | 100 cm to less than 140 cm |
-| DANGER       | 140 cm or greater          |
-| SENSOR_FAULT | Invalid measurement        |
-
-The threshold values are currently intended for prototype development and must be adjusted for the final installation.
-
-The alert evaluation checks the highest threshold first.
-
-This ensures that a water level exceeding multiple thresholds is assigned the most severe applicable status.
-
-### Sensor Faults
-
-If the sensor module returns a negative measurement, the alert module assigns `SENSOR_FAULT`.
-
-The OLED then displays an error message.
-
-This allows the system to distinguish between a low water level and a failed measurement.
-
-## Main Program Loop
-
-The main loop coordinates measurement collection, display updates, and telemetry.
-
-Each activity uses its own timing interval defined in `config.h`.
-
-| Activity              | Configured Interval |
-| --------------------- | ------------------: |
-| Sensor measurement    |           2 seconds |
-| Display refresh       |            1 second |
-| Telemetry publication |          10 seconds |
-
-The firmware uses `millis()` to track elapsed time.
-
-The latest measured water level and alert status are stored so they remain available between measurement cycles.
-
-The main loop also processes Blynk communication events.
-
-### Timing Limitations
-
-The configured intervals represent target update periods.
-
-The current firmware includes blocking operations, including ultrasonic measurements and a delay in the main loop.
-
-As a result, the timing of individual operations may vary.
-
-This behavior should be considered during performance testing, particularly if future features require faster response times.
-
-## Error Handling
-
-The current firmware handles several measurement-related error conditions.
-
-These include:
-
-* Missing echo responses
-* Measurements inside the sensor blind zone
-* Measurements beyond the configured maximum range
-* Measurement cycles with no valid samples
-
-When a measurement cycle fails, the system records a sensor fault instead of using the invalid distance.
-
-The current firmware does not implement advanced fault recovery, repeated-failure tracking, or automatic hardware resets.
-
-These may be considered during future development.
-
-## Serial Debugging
-
-The firmware uses serial output to assist with testing and troubleshooting.
-
-Information printed to the serial monitor includes individual valid distance measurements, selected median values, calculated water levels, and alert states.
-
-This information is useful when validating sensor behavior and comparing measurements against known distances.
-
-## Future Improvements
-
-Potential firmware improvements include:
-
-* Rate-of-rise calculations
-* Additional sensor fault detection
-* Local audible and visual alerts
-* More precise scheduling of system operations
-* Improved connection recovery behavior
-* Additional diagnostic information
-
-These features are not part of the current core implementation.
-
-# Control Flow
+Five delays total 150 ms. Five maximum-duration Echo waits add approximately 150 ms, giving a nominal combined waiting budget of 300 ms before other overhead. This is not a guaranteed worst-case execution time. Selected static tests recorded mean acquisition durations near 270 ms and cycle-start intervals near 500 ms.
 
 ```mermaid
-flowchart TB
-    A([Start]) --> B[Initialize serial, sensor, OLED and telemetry]
-    B --> C[Read millis timestamp and service telemetry]
-
-    subgraph LOOP["Scheduled Operations"]
-        direction LR
-
-        D{Sensor interval elapsed?}
-        E{Display interval elapsed?}
-        F{Telemetry interval elapsed?}
-
-        D -- No --> E
-        E -- No --> F
-
-        D -- Yes --> G["Update timestamp<br/>Acquire and filter measurements<br/>Calculate level and evaluate state"]
-        G --> E
-
-        E -- Yes --> H["Update timestamp<br/>Display level and warning state<br/>or sensor error"]
-        H --> F
-
-        F -- Yes --> I["Update timestamp<br/>Publish V0 and V1<br/>if Blynk connected"]
-    end
-
-    C --> D
-    F -- No --> J([Repeat loop])
-    I --> J
-    J --> C
-
-    classDef initialization fill:#f1f5f9,stroke:#64748b,color:#1e293b
-    classDef sensor fill:#eff6ff,stroke:#2563eb,color:#1e293b
-    classDef display fill:#f0fdfa,stroke:#0d9488,color:#1e293b
-    classDef telemetry fill:#fffbeb,stroke:#d97706,color:#1e293b
-
-    class A,B,C,J initialization
-    class D,G sensor
-    class E,H display
-    class F,I telemetry
-
-    style LOOP fill:transparent,stroke:#94a3b8,stroke-dasharray:5 5
-```    
-
-## Horizontal View
-
-```mermaid
-    flowchart LR
-    A([Start]) --> B["Initialize<br/>modules"]
-    B --> C["Read millis()<br/>Service telemetry"]
-
-    C --> D{"Sensor<br/>500 ms<br/>elapsed?"}
-    D -- Yes --> G["Update timestamp<br/>Acquire and filter<br/>Calculate level<br/>Evaluate state"]
-    D -- No --> E
+flowchart TD
+    A[Start] --> B[Initialize serial, sensor, OLED and telemetry]
+    B --> C[Read millis and service telemetry]
+    C --> D{Sensor due: 500 ms?}
+    D -->|Yes| G[Acquire, filter, calculate and classify]
+    D -->|No| E{Display due: 250 ms?}
     G --> E
-
-    E{"Display<br/>250 ms<br/>elapsed?"}
-    E -- Yes --> H["Update timestamp<br/>Update OLED"]
-    E -- No --> F
+    E -->|Yes| H[Update OLED from cached level]
+    E -->|No| F{Telemetry due: 1000 ms?}
     H --> F
-
-    F{"Telemetry<br/>1000 ms<br/>elapsed?"}
-    F -- Yes --> I["Update timestamp<br/>Publish V0 and V1<br/>if connected"]
-    F -- No --> C
+    F -->|Yes| I[Publish level and state if connected]
+    F -->|No| C
     I --> C
+```
 
-    classDef initialization fill:#f1f5f9,stroke:#64748b,color:#1e293b
-    classDef sensor fill:#eff6ff,stroke:#2563eb,color:#1e293b
-    classDef display fill:#f0fdfa,stroke:#0d9488,color:#1e293b
-    classDef telemetry fill:#fffbeb,stroke:#d97706,color:#1e293b
+## Structured diagnostics
 
-    class A,B,C initialization
-    class D,G sensor
-    class E,H display
-    class F,I telemetry
-    ```
+`LOG_SENSOR_DIAGNOSTICS` is enabled in `sensor.cpp`. Records are buffered during acquisition and printed afterward at 115200 baud, reducing interference from printing between pings. Cycle identifiers associate raw measurements with processed results.
+
+| Record | Contents |
+| --- | --- |
+| `SENSOR_CONFIG` | Mounting height, range, samples, target interval, timeout, delay, nominal sound velocity |
+| `PING` | Cycle, ping number, trigger timestamp, trigger gap, Echo duration, converted distance and validation result |
+| `CYCLE` | ID, start time, acquisition duration, attempts, acceptance/rejection counts and median |
+| `LEVEL` | Cycle, raw level, reported level and clamping flag |
+
+### Individual ping fields
+
+| Field | Meaning |
+| --- | --- |
+| `cycle`, `ping` | Acquisition identifier and index within batch |
+| `trigger_us` | Software timestamp immediately before requesting the rising edge |
+| `gap_us` | Time since prior trigger, or `NA` for the first |
+| `echo_us` | Measured duration, zero for timeout |
+| `cm` | Converted distance, `NA` for timeout |
+| `result` | `ACCEPTED`, `TIMEOUT`, `BELOW_MIN`, or `ABOVE_MAX` |
+
+The acquisition duration includes all five programmed delays but excludes sorting and diagnostic printing. The timestamp is not a direct electrical edge measurement. The `LEVEL` record uses `NA` for raw/clamped fields when acquisition fails and reports −1.00. The main sketch also prints the level and state. Telemetry prints publication and state-transition messages; these are not acknowledgments of cloud receipt.
+
+The [Testing](testing.md) page documents the Python analysis workflow and independent electrical verification.
+
+## Known limitations
+
+The initial cached level and state are zero and Normal before the first valid acquisition. A near-sensor surface can cause a fault instead of a Danger classification. Fixed sound speed causes temperature-dependent error; no temperature compensation, hysteresis, repeated-failure tracking, offline event queue, rate-of-rise logic or active local LED/buzzer outputs are implemented.

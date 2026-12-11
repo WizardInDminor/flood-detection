@@ -1,12 +1,12 @@
 flowchart TD
-    A([Publish called]) --> B{Blynk connected?}
+    A([Publish called]) --> B{Connected?}
     B -- No --> Z([Return])
-    B -- Yes --> C["Publish water level to V0<br/>Publish state to V1"]
-    C --> D{State differs from last published state?}
+    B -- Yes --> C["Publish level V0 and state V1"]
+    C --> D{Published state changed?}
     D -- No --> H
-    D -- Yes --> E{Normal state?}
+    D -- Yes --> E{Normal?}
+    E -- No --> F[Generate Blynk event]
     E -- Yes --> G
-    E -- No --> F[Generate corresponding Blynk event]
-    F --> G[Update last published state]
-    G --> H[Print telemetry publication message]
+    F --> G[Store new state]
+    G --> H[Print publication message]
     H --> Z

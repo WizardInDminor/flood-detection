@@ -1,48 +1,34 @@
-# Flood Detection
+# IoT-Based Flood Detection and Early Warning System
 
-Our ESP32 flood detection capstone project.
+ESP32 flood monitoring proof of concept developed for Old Dominion University's Electrical Engineering Technology senior design program.
 
-## Get a copy of the repo
+**[Complete project documentation](https://wizardindminor.github.io/flood-detection/)** — architecture, hardware, firmware, telemetry, experimental results, design considerations, project management, final deliverables and generated Doxygen API reference.
 
-Using [GitHub Desktop](https://desktop.github.com/):
+## Implemented features
 
-1. Install GitHub Desktop and sign in to GitHub.
-2. Go to **File > Clone repository > URL** and paste:
-   ```text
-   https://github.com/WizardInDminor/flood-detection.git
-   ```
-3. Choose where to save it on your computer and click **Clone**.
+Non-contact ultrasonic sensing, five-ping median filtering, range validation, configurable water-level thresholds, sensor fault indication, local OLED monitoring, Blynk telemetry and smartphone notifications, Wi-Fi reconnection, structured diagnostics and independently authenticated monitoring nodes.
 
-To get the latest changes later, click **Fetch origin**, then **Pull origin** if it appears.
+## Repository organization
 
-If you already use Git, you can clone it from a terminal instead:
+| Path | Purpose |
+| --- | --- |
+| `flood-detection/` | Arduino firmware |
+| `docs/` | MkDocs source and publication assets |
+| `data/` | Experimental serial records and Python analysis |
+| `images/` | Original generated charts |
+| `diagrams/` | Control-flow diagrams |
+| `test_sketches/` | Hardware test sketches |
+| `Doxyfile`, `mkdocs.yml` | Documentation configuration |
+| `.github/workflows/docs.yml` | Combined documentation deployment |
 
-```sh
-git clone https://github.com/WizardInDminor/flood-detection.git
-```
+## Getting started
 
-## Open it in Arduino IDE
+Clone with GitHub Desktop or `git clone https://github.com/WizardInDminor/flood-detection.git`. Open `flood-detection/flood-detection.ino` in Arduino IDE. The documented development baseline is ESP32 3.3.11, U8g2 2.36.19 and Blynk 1.3.5. Copy `secrets.h.example` to `secrets.h` within the firmware directory, configure credentials and do not commit them. Review hardware voltage compatibility and configuration before uploading. Use serial at 115200 baud.
 
-Open the **`flood-detection` folder inside the repo** by opening `flood-detection/flood-detection.ino` in Arduino IDE. Keep the `.h` and `.cpp` files in that same folder so the IDE includes them when it builds.
+See the [Getting Started guide](https://wizardindminor.github.io/flood-detection/#getting-started) for detailed setup and documentation build instructions.
 
-You'll need the **esp32** board package by Espressif Systems and the **U8g2** library installed through Boards Manager and Library Manager. Select your ESP32 board and port, then verify or upload the sketch.
+## Verification
 
-## Open the Doxygen site
+Four representative static datasets contained 1,010 completed cycles and 5,050 firmware-accepted attempts, with approximately 2% distance error at one physical reference and 18.5–42.0% reduction in sample SD after filtering. Dynamic, sensor fault, communication recovery, smartphone notification and two-device integration experiments were also demonstrated. See the site for methods and limitations.
 
-1. Install [Doxygen](https://www.doxygen.nl/download.html) and make sure it's on your PATH.
-2. Open a terminal in the repo's top-level folder (the one with `Doxyfile`) and run:
-   ```sh
-   doxygen Doxyfile
-   ```
-3. Open `build/doxygen/html/index.html` in your browser using the following commands:  
-  
-  **On WINDOWS:**
-  ```sh
-  start build/doxygen/html/index.html
-  ```
-  **On MAC:**
-  ```sh
-  open build/doxygen/html/index.html
-  ```
-
-The generated site isn't included in the repo. Run the command again after code changes to update it.
+This prototype is not a certified public life-safety system. Additional calibration, temperature compensation, environmental protection and communication reliability validation are required before field deployment.

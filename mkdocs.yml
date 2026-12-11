@@ -1,4 +1,5 @@
 site_name: EET Capstone
+site_url: https://wizardindminor.github.io/flood-detection/
 theme:
   name: material
 
@@ -11,12 +12,13 @@ nav:
   - Communications: communications.md
   - Telemetry: telemetry.md
   - Testing: testing.md
+  - Engineering Design Considerations: design-considerations.md
   - Project Management: project-management.md
+  - Final Deliverables: deliverables.md
 
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
-
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
